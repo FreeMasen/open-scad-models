@@ -13,7 +13,7 @@ solid OpenSCAD_Model
       vertex 5.61211 0.399811 48.9
     endloop
   endfacet
-  facet normal 0.954181 0.299229 0
+  facet normal 0.954181 0.299229 -3.30747e-17
     outer loop
       vertex 5.62194 0.368466 48.7002
       vertex 5.73749 0 48.9
@@ -34,7 +34,7 @@ solid OpenSCAD_Model
       vertex 5.73749 0 48.9
     endloop
   endfacet
-  facet normal 0.954179 -0.299237 0
+  facet normal 0.954179 -0.299237 -1.62393e-18
     outer loop
       vertex 5.62194 -0.368466 48.7002
       vertex 5.61211 -0.399811 48.9
@@ -83,14 +83,14 @@ solid OpenSCAD_Model
       vertex 5.61211 -0.399811 48.9
     endloop
   endfacet
-  facet normal 0.718085 -0.695956 0
+  facet normal 0.718085 -0.695956 -6.09297e-18
     outer loop
       vertex 5.27052 -0.752182 48.7002
       vertex 5.24146 -0.782166 48.9
       vertex 5.24146 -0.782166 48.7001
     endloop
   endfacet
-  facet normal 0.502062 -0.864831 0
+  facet normal 0.502062 -0.864831 -3.95387e-18
     outer loop
       vertex 5.19442 -0.80947 48.7002
       vertex 4.64172 -1.13033 48.9
@@ -153,7 +153,7 @@ solid OpenSCAD_Model
       vertex 1.77297 -1.8289 48.7003
     endloop
   endfacet
-  facet normal -0.954181 -0.299229 0
+  facet normal -0.954181 -0.299229 -3.30747e-17
     outer loop
       vertex -5.62194 -0.368466 48.7002
       vertex -5.73749 0 48.9
@@ -174,7 +174,7 @@ solid OpenSCAD_Model
       vertex -5.73749 0 48.9
     endloop
   endfacet
-  facet normal -0.147589 0.989049 0
+  facet normal -0.147589 0.989049 -1.03839e-17
     outer loop
       vertex -2.78281 1.67821 48.7002
       vertex -1.77298 1.8289 48.9
@@ -223,7 +223,7 @@ solid OpenSCAD_Model
       vertex 5.24146 0.782166 48.7001
     endloop
   endfacet
-  facet normal -0.624695 -0.780869 0
+  facet normal -0.624695 -0.780869 7.68936e-22
     outer loop
       vertex -5.6121 -0.399819 48.7003
       vertex -5.61211 -0.399811 48.9
@@ -279,7 +279,7 @@ solid OpenSCAD_Model
       vertex -5.24146 -0.782166 48.7001
     endloop
   endfacet
-  facet normal 0.236583 -0.971611 0
+  facet normal 0.236583 -0.971611 -1.08235e-18
     outer loop
       vertex 2.94484 -1.64686 48.7002
       vertex 2.86874 -1.66539 48.9
@@ -300,7 +300,7 @@ solid OpenSCAD_Model
       vertex 3.83913 -1.42909 48.7001
     endloop
   endfacet
-  facet normal -0.348871 -0.937171 0
+  facet normal -0.348871 -0.937171 2.30924e-18
     outer loop
       vertex -4.57878 -1.15376 48.7002
       vertex -4.64172 -1.13033 48.9
@@ -342,7 +342,7 @@ solid OpenSCAD_Model
       vertex 2.78281 1.67821 48.7002
     endloop
   endfacet
-  facet normal -0.718085 0.695956 0
+  facet normal -0.718085 0.695956 -6.09297e-18
     outer loop
       vertex -5.27052 0.752182 48.7002
       vertex -5.24146 0.782166 48.9
@@ -391,7 +391,7 @@ solid OpenSCAD_Model
       vertex 4.57878 -1.15376 48.7002
     endloop
   endfacet
-  facet normal -0.502062 0.864831 0
+  facet normal -0.502062 0.864831 -3.95387e-18
     outer loop
       vertex -5.19442 0.80947 48.7002
       vertex -4.64172 1.13033 48.9
@@ -433,7 +433,7 @@ solid OpenSCAD_Model
       vertex -2.86874 -1.66539 48.7002
     endloop
   endfacet
-  facet normal -0.236598 -0.971608 0
+  facet normal -0.236598 -0.971608 -1.832e-17
     outer loop
       vertex -2.94484 -1.64686 48.7002
       vertex -3.83913 -1.42909 48.9
@@ -454,14 +454,14 @@ solid OpenSCAD_Model
       vertex 2.86874 1.66539 48.7002
     endloop
   endfacet
-  facet normal 0.236598 0.971608 0
+  facet normal 0.236598 0.971608 -1.832e-17
     outer loop
       vertex 2.94484 1.64686 48.7002
       vertex 3.83913 1.42909 48.9
       vertex 3.83913 1.42909 48.7001
     endloop
   endfacet
-  facet normal 0.348871 0.937171 0
+  facet normal 0.348871 0.937171 2.30924e-18
     outer loop
       vertex 4.57878 1.15376 48.7002
       vertex 4.64172 1.13033 48.9
@@ -916,7 +916,7 @@ solid OpenSCAD_Model
       vertex 0.599716 -1.91249 48.7003
     endloop
   endfacet
-  facet normal 0.147589 -0.989049 0
+  facet normal 0.147589 -0.989049 -1.03839e-17
     outer loop
       vertex 2.78281 -1.67821 48.7002
       vertex 1.77298 -1.8289 48.9
@@ -972,7 +972,7 @@ solid OpenSCAD_Model
       vertex 0.599716 1.91249 48.7003
     endloop
   endfacet
-  facet normal -0.236583 0.971611 0
+  facet normal -0.236583 0.971611 -1.08235e-18
     outer loop
       vertex -2.94484 1.64686 48.7002
       vertex -2.86874 1.66539 48.9
@@ -993,7 +993,7 @@ solid OpenSCAD_Model
       vertex -3.83913 1.42909 48.7001
     endloop
   endfacet
-  facet normal -0.954179 0.299237 0
+  facet normal -0.954179 0.299237 -1.62393e-18
     outer loop
       vertex -5.62194 0.368466 48.7002
       vertex -5.61211 0.399811 48.9
@@ -1084,7 +1084,7 @@ solid OpenSCAD_Model
       vertex 5.6121 0.399819 48.7003
     endloop
   endfacet
-  facet normal 0.624695 0.780869 0
+  facet normal 0.624695 0.780869 7.68936e-22
     outer loop
       vertex 5.6121 0.399819 48.7003
       vertex 5.61211 0.399811 48.9
@@ -1147,28 +1147,28 @@ solid OpenSCAD_Model
       vertex -0.599716 -1.91249 48.7003
     endloop
   endfacet
-  facet normal 0.954183 0.299222 0
+  facet normal 0.954183 0.299222 8.39055e-18
     outer loop
       vertex 5.69759 0 49.1
       vertex 5.57596 0.387863 48.9
       vertex 5.57596 0.387863 49.1
     endloop
   endfacet
-  facet normal 0.954183 0.299222 0
+  facet normal 0.954183 0.299222 8.39055e-18
     outer loop
       vertex 5.57596 0.387863 48.9
       vertex 5.69759 0 49.1
       vertex 5.69759 0 48.9
     endloop
   endfacet
-  facet normal 0.954176 -0.299245 0
+  facet normal 0.954176 -0.299245 -1.20106e-17
     outer loop
       vertex 5.57594 -0.387894 49.1
       vertex 5.69759 0 48.9
       vertex 5.69759 0 49.1
     endloop
   endfacet
-  facet normal 0.954176 -0.299245 0
+  facet normal 0.954176 -0.299245 -1.20106e-17
     outer loop
       vertex 5.69759 0 48.9
       vertex 5.57594 -0.387894 49.1
@@ -1187,6 +1187,20 @@ solid OpenSCAD_Model
       vertex -2.85565 -1.64006 49.1
       vertex -3.82057 -1.40509 48.9
       vertex -2.85565 -1.64006 48.9
+    endloop
+  endfacet
+  facet normal -0.236607 0.971605 0
+    outer loop
+      vertex -2.85547 1.64009 48.9
+      vertex -3.82068 1.40504 49.1
+      vertex -2.85547 1.64009 49.1
+    endloop
+  endfacet
+  facet normal -0.236607 0.971605 0
+    outer loop
+      vertex -3.82068 1.40504 49.1
+      vertex -2.85547 1.64009 48.9
+      vertex -3.82068 1.40504 48.9
     endloop
   endfacet
   facet normal -0.147596 -0.989048 0
@@ -1273,28 +1287,28 @@ solid OpenSCAD_Model
       vertex -4.6179 1.10829 48.9
     endloop
   endfacet
-  facet normal -0.717989 -0.696055 0
+  facet normal -0.717989 -0.696055 -1.02786e-16
     outer loop
       vertex -5.21175 -0.76355 48.9
       vertex -5.57596 -0.387863 49.1
       vertex -5.57596 -0.387863 48.9
     endloop
   endfacet
-  facet normal -0.717989 -0.696055 0
+  facet normal -0.717989 -0.696055 -1.02786e-16
     outer loop
       vertex -5.57596 -0.387863 49.1
       vertex -5.21175 -0.76355 48.9
       vertex -5.21175 -0.76355 49.1
     endloop
   endfacet
-  facet normal -0.954183 -0.299222 0
+  facet normal -0.954183 -0.299222 8.39055e-18
     outer loop
       vertex -5.57596 -0.387863 48.9
       vertex -5.69759 0 49.1
       vertex -5.69759 0 48.9
     endloop
   endfacet
-  facet normal -0.954183 -0.299222 0
+  facet normal -0.954183 -0.299222 8.39055e-18
     outer loop
       vertex -5.69759 0 49.1
       vertex -5.57596 -0.387863 48.9
@@ -1861,56 +1875,56 @@ solid OpenSCAD_Model
       vertex 3.82068 -1.40504 48.9
     endloop
   endfacet
-  facet normal -0.954176 0.299245 0
+  facet normal -0.954176 0.299245 -1.20106e-17
     outer loop
       vertex -5.69759 0 48.9
       vertex -5.57594 0.387894 49.1
       vertex -5.57594 0.387894 48.9
     endloop
   endfacet
-  facet normal -0.954176 0.299245 0
+  facet normal -0.954176 0.299245 -1.20106e-17
     outer loop
       vertex -5.57594 0.387894 49.1
       vertex -5.69759 0 48.9
       vertex -5.69759 0 49.1
     endloop
   endfacet
-  facet normal -0.717979 0.696065 0
+  facet normal -0.717979 0.696065 7.87523e-17
     outer loop
       vertex -5.57594 0.387894 48.9
       vertex -5.21178 0.763519 49.1
       vertex -5.21178 0.763519 48.9
     endloop
   endfacet
-  facet normal -0.717979 0.696065 0
+  facet normal -0.717979 0.696065 7.87523e-17
     outer loop
       vertex -5.21178 0.763519 49.1
       vertex -5.57594 0.387894 48.9
       vertex -5.57594 0.387894 49.1
     endloop
   endfacet
-  facet normal 0.717989 0.696055 0
+  facet normal 0.717989 0.696055 -1.02786e-16
     outer loop
       vertex 5.57596 0.387863 49.1
       vertex 5.21175 0.76355 48.9
       vertex 5.21175 0.76355 49.1
     endloop
   endfacet
-  facet normal 0.717989 0.696055 0
+  facet normal 0.717989 0.696055 -1.02786e-16
     outer loop
       vertex 5.21175 0.76355 48.9
       vertex 5.57596 0.387863 49.1
       vertex 5.57596 0.387863 48.9
     endloop
   endfacet
-  facet normal 0.717979 -0.696065 0
+  facet normal 0.717979 -0.696065 7.87523e-17
     outer loop
       vertex 5.21178 -0.763519 49.1
       vertex 5.57594 -0.387894 48.9
       vertex 5.57594 -0.387894 49.1
     endloop
   endfacet
-  facet normal 0.717979 -0.696065 0
+  facet normal 0.717979 -0.696065 7.87523e-17
     outer loop
       vertex 5.57594 -0.387894 48.9
       vertex 5.21178 -0.763519 49.1
@@ -1959,20 +1973,6 @@ solid OpenSCAD_Model
       vertex 2.85565 1.64006 48.9
     endloop
   endfacet
-  facet normal -0.236607 0.971605 0
-    outer loop
-      vertex -2.85547 1.64009 48.9
-      vertex -3.82068 1.40504 49.1
-      vertex -2.85547 1.64009 49.1
-    endloop
-  endfacet
-  facet normal -0.236607 0.971605 0
-    outer loop
-      vertex -3.82068 1.40504 49.1
-      vertex -2.85547 1.64009 48.9
-      vertex -3.82068 1.40504 48.9
-    endloop
-  endfacet
   facet normal 0.502053 0.864837 -0
     outer loop
       vertex 5.21175 0.76355 48.9
@@ -1987,28 +1987,28 @@ solid OpenSCAD_Model
       vertex 4.6179 1.10829 48.9
     endloop
   endfacet
-  facet normal 0.954181 0.299231 0
+  facet normal 0.954181 0.299231 -8.04758e-19
     outer loop
       vertex 5.6125 0 49.3
       vertex 5.50169 0.353348 49.1
       vertex 5.50169 0.353348 49.3
     endloop
   endfacet
-  facet normal 0.954181 0.299231 0
+  facet normal 0.954181 0.299231 -8.04758e-19
     outer loop
       vertex 5.50169 0.353348 49.1
       vertex 5.6125 0 49.3
       vertex 5.6125 0 49.1
     endloop
   endfacet
-  facet normal 0.954181 -0.299231 0
+  facet normal 0.954181 -0.299231 8.04758e-19
     outer loop
       vertex 5.50169 -0.353348 49.3
       vertex 5.6125 0 49.1
       vertex 5.6125 0 49.3
     endloop
   endfacet
-  facet normal 0.954181 -0.299231 0
+  facet normal 0.954181 -0.299231 8.04758e-19
     outer loop
       vertex 5.6125 0 49.1
       vertex 5.50169 -0.353348 49.3
@@ -2027,6 +2027,20 @@ solid OpenSCAD_Model
       vertex -2.83382 -1.57253 49.3
       vertex -3.78947 -1.3398 49.1
       vertex -2.83382 -1.57253 49.1
+    endloop
+  endfacet
+  facet normal -0.236603 0.971606 0
+    outer loop
+      vertex -2.83385 1.57251 49.1
+      vertex -3.78947 1.3398 49.3
+      vertex -2.83385 1.57251 49.3
+    endloop
+  endfacet
+  facet normal -0.236603 0.971606 0
+    outer loop
+      vertex -3.78947 1.3398 49.3
+      vertex -2.83385 1.57251 49.1
+      vertex -3.78947 1.3398 49.1
     endloop
   endfacet
   facet normal -0.147583 -0.98905 0
@@ -2113,28 +2127,28 @@ solid OpenSCAD_Model
       vertex -4.57561 1.04716 49.1
     endloop
   endfacet
-  facet normal -0.717968 -0.696076 0
+  facet normal -0.717968 -0.696076 -1.01326e-17
     outer loop
       vertex -5.15527 -0.710663 49.1
       vertex -5.50169 -0.353348 49.3
       vertex -5.50169 -0.353348 49.1
     endloop
   endfacet
-  facet normal -0.717968 -0.696076 0
+  facet normal -0.717968 -0.696076 -1.01326e-17
     outer loop
       vertex -5.50169 -0.353348 49.3
       vertex -5.15527 -0.710663 49.1
       vertex -5.15527 -0.710663 49.3
     endloop
   endfacet
-  facet normal -0.954181 -0.299231 0
+  facet normal -0.954181 -0.299231 -8.04758e-19
     outer loop
       vertex -5.50169 -0.353348 49.1
       vertex -5.6125 0 49.3
       vertex -5.6125 0 49.1
     endloop
   endfacet
-  facet normal -0.954181 -0.299231 0
+  facet normal -0.954181 -0.299231 -8.04758e-19
     outer loop
       vertex -5.6125 0 49.3
       vertex -5.50169 -0.353348 49.1
@@ -2573,20 +2587,6 @@ solid OpenSCAD_Model
       vertex -5.47163 0 49.3
       vertex -5.6125 0 49.3
       vertex -5.50169 -0.353348 49.3
-    endloop
-  endfacet
-  facet normal -0.0710563 0.997472 0
-    outer loop
-      vertex -0.59285 1.81651 49.1
-      vertex -1.75223 1.73392 49.3
-      vertex -0.59285 1.81651 49.3
-    endloop
-  endfacet
-  facet normal -0.0710563 0.997472 0
-    outer loop
-      vertex -1.75223 1.73392 49.3
-      vertex -0.59285 1.81651 49.1
-      vertex -1.75223 1.73392 49.1
     endloop
   endfacet
   facet normal -0.0710566 -0.997472 0
@@ -2701,56 +2701,56 @@ solid OpenSCAD_Model
       vertex 3.78947 -1.3398 49.1
     endloop
   endfacet
-  facet normal -0.954181 0.299231 0
+  facet normal -0.954181 0.299231 8.04758e-19
     outer loop
       vertex -5.6125 0 49.1
       vertex -5.50169 0.353348 49.3
       vertex -5.50169 0.353348 49.1
     endloop
   endfacet
-  facet normal -0.954181 0.299231 0
+  facet normal -0.954181 0.299231 8.04758e-19
     outer loop
       vertex -5.50169 0.353348 49.3
       vertex -5.6125 0 49.1
       vertex -5.6125 0 49.3
     endloop
   endfacet
-  facet normal -0.717968 0.696076 0
+  facet normal -0.717968 0.696076 1.01326e-17
     outer loop
       vertex -5.50169 0.353348 49.1
       vertex -5.15527 0.710663 49.3
       vertex -5.15527 0.710663 49.1
     endloop
   endfacet
-  facet normal -0.717968 0.696076 0
+  facet normal -0.717968 0.696076 1.01326e-17
     outer loop
       vertex -5.15527 0.710663 49.3
       vertex -5.50169 0.353348 49.1
       vertex -5.50169 0.353348 49.3
     endloop
   endfacet
-  facet normal 0.717968 0.696076 0
+  facet normal 0.717968 0.696076 -1.01326e-17
     outer loop
       vertex 5.50169 0.353348 49.3
       vertex 5.15527 0.710663 49.1
       vertex 5.15527 0.710663 49.3
     endloop
   endfacet
-  facet normal 0.717968 0.696076 0
+  facet normal 0.717968 0.696076 -1.01326e-17
     outer loop
       vertex 5.15527 0.710663 49.1
       vertex 5.50169 0.353348 49.3
       vertex 5.50169 0.353348 49.1
     endloop
   endfacet
-  facet normal 0.717968 -0.696076 0
+  facet normal 0.717968 -0.696076 1.01326e-17
     outer loop
       vertex 5.15527 -0.710663 49.3
       vertex 5.50169 -0.353348 49.1
       vertex 5.50169 -0.353348 49.3
     endloop
   endfacet
-  facet normal 0.717968 -0.696076 0
+  facet normal 0.717968 -0.696076 1.01326e-17
     outer loop
       vertex 5.50169 -0.353348 49.1
       vertex 5.15527 -0.710663 49.3
@@ -2769,6 +2769,20 @@ solid OpenSCAD_Model
       vertex -5.15527 0.710663 49.3
       vertex -4.57561 1.04716 49.1
       vertex -5.15527 0.710663 49.1
+    endloop
+  endfacet
+  facet normal -0.0710563 0.997472 0
+    outer loop
+      vertex -0.59285 1.81651 49.1
+      vertex -1.75223 1.73392 49.3
+      vertex -0.59285 1.81651 49.3
+    endloop
+  endfacet
+  facet normal -0.0710563 0.997472 0
+    outer loop
+      vertex -1.75223 1.73392 49.3
+      vertex -0.59285 1.81651 49.1
+      vertex -1.75223 1.73392 49.1
     endloop
   endfacet
   facet normal 0.348862 0.937174 -0
@@ -2799,20 +2813,6 @@ solid OpenSCAD_Model
       vertex 2.83382 1.57253 49.1
     endloop
   endfacet
-  facet normal -0.236603 0.971606 0
-    outer loop
-      vertex -2.83385 1.57251 49.1
-      vertex -3.78947 1.3398 49.3
-      vertex -2.83385 1.57251 49.3
-    endloop
-  endfacet
-  facet normal -0.236603 0.971606 0
-    outer loop
-      vertex -3.78947 1.3398 49.3
-      vertex -2.83385 1.57251 49.1
-      vertex -3.78947 1.3398 49.1
-    endloop
-  endfacet
   facet normal 0.502047 0.864841 -0
     outer loop
       vertex 5.15527 0.710663 49.1
@@ -2827,28 +2827,28 @@ solid OpenSCAD_Model
       vertex 4.57561 1.04716 49.1
     endloop
   endfacet
-  facet normal 0.954191 0.299199 0
+  facet normal 0.954191 0.299199 6.67164e-18
     outer loop
       vertex 5.47163 -1.52588e-05 49.5
       vertex 5.38045 0.290771 49.3
       vertex 5.38045 0.290771 49.5
     endloop
   endfacet
-  facet normal 0.954191 0.299199 0
+  facet normal 0.954191 0.299199 6.67164e-18
     outer loop
       vertex 5.38045 0.290771 49.3
       vertex 5.47163 -1.52588e-05 49.5
       vertex 5.47163 -1.52588e-05 49.3
     endloop
   endfacet
-  facet normal 0.954187 -0.299212 0
+  facet normal 0.954187 -0.299212 -1.35432e-17
     outer loop
       vertex 5.38046 -0.290756 49.5
       vertex 5.47163 -1.52588e-05 49.3
       vertex 5.47163 -1.52588e-05 49.5
     endloop
   endfacet
-  facet normal 0.954187 -0.299212 0
+  facet normal 0.954187 -0.299212 -1.35432e-17
     outer loop
       vertex 5.47163 -1.52588e-05 49.3
       vertex 5.38046 -0.290756 49.5
@@ -2967,28 +2967,28 @@ solid OpenSCAD_Model
       vertex -4.5106 0.937698 49.3
     endloop
   endfacet
-  facet normal -0.717987 -0.696057 0
+  facet normal -0.717987 -0.696057 3.39898e-17
     outer loop
       vertex -5.06572 -0.615417 49.3
       vertex -5.38045 -0.290771 49.5
       vertex -5.38045 -0.290771 49.3
     endloop
   endfacet
-  facet normal -0.717987 -0.696057 0
+  facet normal -0.717987 -0.696057 3.39898e-17
     outer loop
       vertex -5.38045 -0.290771 49.5
       vertex -5.06572 -0.615417 49.3
       vertex -5.06572 -0.615417 49.5
     endloop
   endfacet
-  facet normal -0.954186 -0.299214 0
+  facet normal -0.954186 -0.299214 -2.12786e-17
     outer loop
       vertex -5.38045 -0.290771 49.3
       vertex -5.47163 0 49.5
       vertex -5.47163 0 49.3
     endloop
   endfacet
-  facet normal -0.954186 -0.299214 0
+  facet normal -0.954186 -0.299214 -2.12786e-17
     outer loop
       vertex -5.47163 0 49.5
       vertex -5.38045 -0.290771 49.3
@@ -3555,56 +3555,56 @@ solid OpenSCAD_Model
       vertex 3.74268 -1.22354 49.3
     endloop
   endfacet
-  facet normal -0.954191 0.299198 0
+  facet normal -0.954191 0.299198 -2.09091e-17
     outer loop
       vertex -5.47163 0 49.3
       vertex -5.38046 0.290756 49.5
       vertex -5.38046 0.290756 49.3
     endloop
   endfacet
-  facet normal -0.954191 0.299198 0
+  facet normal -0.954191 0.299198 -2.09091e-17
     outer loop
       vertex -5.38046 0.290756 49.5
       vertex -5.47163 0 49.3
       vertex -5.47163 0 49.5
     endloop
   endfacet
-  facet normal -0.717992 0.696051 0
+  facet normal -0.717992 0.696051 3.74523e-17
     outer loop
       vertex -5.38046 0.290756 49.3
       vertex -5.06572 0.615417 49.5
       vertex -5.06572 0.615417 49.3
     endloop
   endfacet
-  facet normal -0.717992 0.696051 0
+  facet normal -0.717992 0.696051 3.74523e-17
     outer loop
       vertex -5.06572 0.615417 49.5
       vertex -5.38046 0.290756 49.3
       vertex -5.38046 0.290756 49.5
     endloop
   endfacet
-  facet normal 0.717987 0.696057 0
+  facet normal 0.717987 0.696057 3.39898e-17
     outer loop
       vertex 5.38045 0.290771 49.5
       vertex 5.06572 0.615417 49.3
       vertex 5.06572 0.615417 49.5
     endloop
   endfacet
-  facet normal 0.717987 0.696057 0
+  facet normal 0.717987 0.696057 3.39898e-17
     outer loop
       vertex 5.06572 0.615417 49.3
       vertex 5.38045 0.290771 49.5
       vertex 5.38045 0.290771 49.3
     endloop
   endfacet
-  facet normal 0.717992 -0.696051 0
+  facet normal 0.717992 -0.696051 3.74523e-17
     outer loop
       vertex 5.06572 -0.615417 49.5
       vertex 5.38046 -0.290756 49.3
       vertex 5.38046 -0.290756 49.5
     endloop
   endfacet
-  facet normal 0.717992 -0.696051 0
+  facet normal 0.717992 -0.696051 3.74523e-17
     outer loop
       vertex 5.38046 -0.290756 49.3
       vertex 5.06572 -0.615417 49.5
@@ -3667,28 +3667,28 @@ solid OpenSCAD_Model
       vertex 4.5106 0.937698 49.3
     endloop
   endfacet
-  facet normal 0.954194 0.299187 0
+  facet normal 0.954194 0.299187 -3.05867e-18
     outer loop
       vertex 5.24329 0 49.7
       vertex 5.18549 0.184341 49.5
       vertex 5.18549 0.184341 49.7
     endloop
   endfacet
-  facet normal 0.954194 0.299187 0
+  facet normal 0.954194 0.299187 -3.05867e-18
     outer loop
       vertex 5.18549 0.184341 49.5
       vertex 5.24329 0 49.7
       vertex 5.24329 0 49.5
     endloop
   endfacet
-  facet normal 0.954194 -0.299187 0
+  facet normal 0.954194 -0.299187 3.05867e-18
     outer loop
       vertex 5.18549 -0.184341 49.7
       vertex 5.24329 0 49.5
       vertex 5.24329 0 49.7
     endloop
   endfacet
-  facet normal 0.954194 -0.299187 0
+  facet normal 0.954194 -0.299187 3.05867e-18
     outer loop
       vertex 5.24329 0 49.5
       vertex 5.18549 -0.184341 49.7
@@ -3807,28 +3807,28 @@ solid OpenSCAD_Model
       vertex -4.40968 0.752518 49.5
     endloop
   endfacet
-  facet normal -0.717954 -0.69609 0
+  facet normal -0.717954 -0.69609 -1.06285e-17
     outer loop
       vertex -4.92427 -0.453766 49.5
       vertex -5.18549 -0.184341 49.7
       vertex -5.18549 -0.184341 49.5
     endloop
   endfacet
-  facet normal -0.717954 -0.69609 0
+  facet normal -0.717954 -0.69609 -1.06285e-17
     outer loop
       vertex -5.18549 -0.184341 49.7
       vertex -4.92427 -0.453766 49.5
       vertex -4.92427 -0.453766 49.7
     endloop
   endfacet
-  facet normal -0.954194 -0.299187 0
+  facet normal -0.954194 -0.299187 -3.05867e-18
     outer loop
       vertex -5.18549 -0.184341 49.5
       vertex -5.24329 0 49.7
       vertex -5.24329 0 49.5
     endloop
   endfacet
-  facet normal -0.954194 -0.299187 0
+  facet normal -0.954194 -0.299187 -3.05867e-18
     outer loop
       vertex -5.24329 0 49.7
       vertex -5.18549 -0.184341 49.5
@@ -4339,56 +4339,56 @@ solid OpenSCAD_Model
       vertex 3.6714 -1.02733 49.5
     endloop
   endfacet
-  facet normal -0.954194 0.299187 0
+  facet normal -0.954194 0.299187 3.05867e-18
     outer loop
       vertex -5.24329 0 49.5
       vertex -5.18549 0.184341 49.7
       vertex -5.18549 0.184341 49.5
     endloop
   endfacet
-  facet normal -0.954194 0.299187 0
+  facet normal -0.954194 0.299187 3.05867e-18
     outer loop
       vertex -5.18549 0.184341 49.7
       vertex -5.24329 0 49.5
       vertex -5.24329 0 49.7
     endloop
   endfacet
-  facet normal -0.717954 0.69609 0
+  facet normal -0.717954 0.69609 1.06285e-17
     outer loop
       vertex -5.18549 0.184341 49.5
       vertex -4.92427 0.453766 49.7
       vertex -4.92427 0.453766 49.5
     endloop
   endfacet
-  facet normal -0.717954 0.69609 0
+  facet normal -0.717954 0.69609 1.06285e-17
     outer loop
       vertex -4.92427 0.453766 49.7
       vertex -5.18549 0.184341 49.5
       vertex -5.18549 0.184341 49.7
     endloop
   endfacet
-  facet normal 0.717954 0.69609 0
+  facet normal 0.717954 0.69609 -1.06285e-17
     outer loop
       vertex 5.18549 0.184341 49.7
       vertex 4.92427 0.453766 49.5
       vertex 4.92427 0.453766 49.7
     endloop
   endfacet
-  facet normal 0.717954 0.69609 0
+  facet normal 0.717954 0.69609 -1.06285e-17
     outer loop
       vertex 4.92427 0.453766 49.5
       vertex 5.18549 0.184341 49.7
       vertex 5.18549 0.184341 49.5
     endloop
   endfacet
-  facet normal 0.717954 -0.69609 0
+  facet normal 0.717954 -0.69609 1.06285e-17
     outer loop
       vertex 4.92427 -0.453766 49.7
       vertex 5.18549 -0.184341 49.5
       vertex 5.18549 -0.184341 49.7
     endloop
   endfacet
-  facet normal 0.717954 -0.69609 0
+  facet normal 0.717954 -0.69609 1.06285e-17
     outer loop
       vertex 5.18549 -0.184341 49.5
       vertex 4.92427 -0.453766 49.7
@@ -4675,6 +4675,20 @@ solid OpenSCAD_Model
       vertex -4.48932 0 49.9
     endloop
   endfacet
+  facet normal 0 1 -0
+    outer loop
+      vertex 0.554352 0.881241 49.7
+      vertex -0.554352 0.881241 49.9
+      vertex 0.554352 0.881241 49.9
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex -0.554352 0.881241 49.9
+      vertex 0.554352 0.881241 49.7
+      vertex -0.554352 0.881241 49.7
+    endloop
+  endfacet
   facet normal -0.236591 -0.971609 0
     outer loop
       vertex -3.48259 -0.448059 49.7
@@ -4869,20 +4883,6 @@ solid OpenSCAD_Model
       vertex -4.13733 0.204346 49.9
       vertex -3.48259 0.448059 49.7
       vertex -4.13733 0.204346 49.7
-    endloop
-  endfacet
-  facet normal 0 1 -0
-    outer loop
-      vertex 0.554352 0.881241 49.7
-      vertex -0.554352 0.881241 49.9
-      vertex 0.554352 0.881241 49.9
-    endloop
-  endfacet
-  facet normal 0 1 0
-    outer loop
-      vertex -0.554352 0.881241 49.9
-      vertex 0.554352 0.881241 49.7
-      vertex -0.554352 0.881241 49.7
     endloop
   endfacet
   facet normal 0.236591 0.971609 -0
@@ -5088,7 +5088,7 @@ solid OpenSCAD_Model
       vertex 0.599716 -1.91249 48.7003
     endloop
   endfacet
-  facet normal 0 -0.999512 0.0312351
+  facet normal 1.18381e-12 -0.999512 0.0312351
     outer loop
       vertex -0.782983 -2.49688 30
       vertex -0.599716 -1.91249 48.7003
@@ -5312,7 +5312,7 @@ solid OpenSCAD_Model
       vertex -0.599716 1.91249 48.7003
     endloop
   endfacet
-  facet normal 0 0.999512 0.0312351
+  facet normal -1.18381e-12 0.999512 0.0312351
     outer loop
       vertex 0.782983 2.49688 30
       vertex 0.599716 1.91249 48.7003
@@ -5445,7 +5445,7 @@ solid OpenSCAD_Model
       vertex -3.74531 2.17427 30
     endloop
   endfacet
-  facet normal 0 0.999554 0.0298712
+  facet normal 7.7451e-13 0.999554 0.0298712
     outer loop
       vertex -2.31473 2.38775 30
       vertex -1.77298 1.8289 48.7003
@@ -5494,7 +5494,7 @@ solid OpenSCAD_Model
       vertex -6.06004 1.47571 30
     endloop
   endfacet
-  facet normal 0 -0.999554 0.0298712
+  facet normal -7.7451e-13 -0.999554 0.0298712
     outer loop
       vertex 2.31473 -2.38775 30
       vertex 1.77298 -1.8289 48.7003
@@ -5515,7 +5515,7 @@ solid OpenSCAD_Model
       vertex 2.3201 -2.38695 30
     endloop
   endfacet
-  facet normal 0 0.999918 0.0127793
+  facet normal -5.78428e-13 0.999918 0.0127793
     outer loop
       vertex -6.84303 1.02116 30
       vertex -5.24146 0.782166 48.7001
@@ -5683,7 +5683,7 @@ solid OpenSCAD_Model
       vertex 5.27052 -0.752182 48.7002
     endloop
   endfacet
-  facet normal 0 -0.999918 0.0127793
+  facet normal 5.78428e-13 -0.999918 0.0127793
     outer loop
       vertex 6.84303 -1.02116 30
       vertex 5.24146 -0.782166 48.7001
@@ -6336,6 +6336,62 @@ solid OpenSCAD_Model
   endfacet
   facet normal 0 0 1
     outer loop
+      vertex 9.78148 1.04528 29
+      vertex 9.78146 1.04527 29
+      vertex 10 0 29
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 9.78148 1.04528 29
+      vertex 9.13545 2.04488 29
+      vertex 9.78146 1.04527 29
+    endloop
+  endfacet
+  facet normal -0 0 1
+    outer loop
+      vertex 8.09016 2.95511 29
+      vertex 9.13545 2.04488 29
+      vertex 8.09017 2.95511 29
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 6.69131 3.73619 29
+      vertex 8.09016 2.95511 29
+      vertex 8.09017 2.95511 29
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 6.69131 3.73619 29
+      vertex 6.6913 3.73619 29
+      vertex 8.09016 2.95511 29
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 5 4.35398 29
+      vertex 6.6913 3.73619 29
+      vertex 6.69131 3.73619 29
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 5 4.35398 29
+      vertex 5 4.35397 29
+      vertex 6.6913 3.73619 29
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 5 4.35398 29
+      vertex 4.36667 4.49574 29
+      vertex 5 4.35397 29
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
       vertex -3.09016 -4.78146 29
       vertex -1.04528 -5 29
       vertex -1.04527 -5 29
@@ -6413,62 +6469,6 @@ solid OpenSCAD_Model
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 9.78148 1.04528 29
-      vertex 9.78146 1.04527 29
-      vertex 10 0 29
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 9.78148 1.04528 29
-      vertex 9.13545 2.04488 29
-      vertex 9.78146 1.04527 29
-    endloop
-  endfacet
-  facet normal -0 0 1
-    outer loop
-      vertex 8.09016 2.95511 29
-      vertex 9.13545 2.04488 29
-      vertex 8.09017 2.95511 29
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 6.69131 3.73619 29
-      vertex 8.09016 2.95511 29
-      vertex 8.09017 2.95511 29
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 6.69131 3.73619 29
-      vertex 6.6913 3.73619 29
-      vertex 8.09016 2.95511 29
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 5 4.35398 29
-      vertex 6.6913 3.73619 29
-      vertex 6.69131 3.73619 29
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 5 4.35398 29
-      vertex 5 4.35397 29
-      vertex 6.6913 3.73619 29
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 5 4.35398 29
-      vertex 4.36667 4.49574 29
-      vertex 5 4.35397 29
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
       vertex -6.69131 3.73619 29
       vertex -6.6913 3.73619 29
       vertex -5.36667 4.22004 29
@@ -6509,18 +6509,32 @@ solid OpenSCAD_Model
       vertex -10 0 29
     endloop
   endfacet
-  facet normal 0.978837 -0.204644 0
+  facet normal 0.978837 -0.204644 6.41408e-18
     outer loop
       vertex 9.76245 -1.03746 29.2
       vertex 9.97935 0 29
       vertex 9.97935 0 29.2
     endloop
   endfacet
-  facet normal 0.978837 -0.204644 0
+  facet normal 0.978837 -0.204644 6.41408e-18
     outer loop
       vertex 9.97935 0 29
       vertex 9.76245 -1.03746 29.2
       vertex 9.76245 -1.03746 29
+    endloop
+  endfacet
+  facet normal -0.487517 0.873114 0
+    outer loop
+      vertex -6.68286 3.71776 29
+      vertex -8.07845 2.93851 29.2
+      vertex -6.68286 3.71776 29.2
+    endloop
+  endfacet
+  facet normal -0.487517 0.873114 0
+    outer loop
+      vertex -8.07845 2.93851 29.2
+      vertex -6.68286 3.71776 29
+      vertex -8.07845 2.93851 29
     endloop
   endfacet
   facet normal 0.343096 0.939301 -0
@@ -6551,14 +6565,14 @@ solid OpenSCAD_Model
       vertex 4.99426 -4.33455 29
     endloop
   endfacet
-  facet normal -0.978837 0.204644 0
+  facet normal -0.978837 0.204644 6.41408e-18
     outer loop
       vertex -9.97935 0 29
       vertex -9.76245 1.03746 29.2
       vertex -9.76245 1.03746 29
     endloop
   endfacet
-  facet normal -0.978837 0.204644 0
+  facet normal -0.978837 0.204644 6.41408e-18
     outer loop
       vertex -9.76245 1.03746 29.2
       vertex -9.97935 0 29
@@ -6579,14 +6593,14 @@ solid OpenSCAD_Model
       vertex 9.12004 -2.03149 29
     endloop
   endfacet
-  facet normal -0.978837 -0.204644 0
+  facet normal -0.978837 -0.204644 -6.41408e-18
     outer loop
       vertex -9.76245 -1.03746 29
       vertex -9.97935 0 29.2
       vertex -9.97935 0 29
     endloop
   endfacet
-  facet normal -0.978837 -0.204644 0
+  facet normal -0.978837 -0.204644 -6.41408e-18
     outer loop
       vertex -9.97935 0 29.2
       vertex -9.76245 -1.03746 29
@@ -6605,6 +6619,20 @@ solid OpenSCAD_Model
       vertex -6.68286 -3.71776 29.2
       vertex -8.07845 -2.93851 29
       vertex -6.68286 -3.71776 29
+    endloop
+  endfacet
+  facet normal -0.839873 0.542783 -1.30602e-16
+    outer loop
+      vertex -9.76245 1.03746 29
+      vertex -9.12004 2.03149 29.2
+      vertex -9.12004 2.03149 29
+    endloop
+  endfacet
+  facet normal -0.839873 0.542783 -1.30602e-16
+    outer loop
+      vertex -9.12004 2.03149 29.2
+      vertex -9.76245 1.03746 29
+      vertex -9.76245 1.03746 29.2
     endloop
   endfacet
   facet normal -0.343096 -0.939301 0
@@ -6677,7 +6705,7 @@ solid OpenSCAD_Model
       vertex -6.68286 3.71776 29.2
     endloop
   endfacet
-  facet normal -0.343066 0.939311 0
+  facet normal -0.343066 0.939311 4.86879e-17
     outer loop
       vertex -5.3 4.22287 29.1868
       vertex -5.23333 4.24722 29.2
@@ -6691,14 +6719,14 @@ solid OpenSCAD_Model
       vertex -5.3 4.22287 29.1868
     endloop
   endfacet
-  facet normal -0.343095 0.939301 0
+  facet normal -0.343095 0.939301 1.40225e-16
     outer loop
       vertex -6.68286 3.71776 29
       vertex -5.36667 4.19852 29.0884
       vertex -5.36667 4.19852 29
     endloop
   endfacet
-  facet normal -0.343095 0.939301 0
+  facet normal -0.343095 0.939301 6.19793e-17
     outer loop
       vertex -5.36667 4.19852 29.0884
       vertex -6.68286 3.71776 29
@@ -6719,14 +6747,14 @@ solid OpenSCAD_Model
       vertex 6.68286 -3.71776 29
     endloop
   endfacet
-  facet normal 0.839873 -0.542783 0
+  facet normal 0.839873 -0.542783 -1.30602e-16
     outer loop
       vertex 9.12004 -2.03149 29.2
       vertex 9.76245 -1.03746 29
       vertex 9.76245 -1.03746 29.2
     endloop
   endfacet
-  facet normal 0.839873 -0.542783 0
+  facet normal 0.839873 -0.542783 -1.30602e-16
     outer loop
       vertex 9.76245 -1.03746 29
       vertex 9.12004 -2.03149 29.2
@@ -6803,46 +6831,18 @@ solid OpenSCAD_Model
       vertex 1.04413 -4.9798 29
     endloop
   endfacet
-  facet normal -0.839873 0.542783 0
-    outer loop
-      vertex -9.76245 1.03746 29
-      vertex -9.12004 2.03149 29.2
-      vertex -9.12004 2.03149 29
-    endloop
-  endfacet
-  facet normal -0.839873 0.542783 0
-    outer loop
-      vertex -9.12004 2.03149 29.2
-      vertex -9.76245 1.03746 29
-      vertex -9.76245 1.03746 29.2
-    endloop
-  endfacet
-  facet normal -0.839873 -0.542783 0
+  facet normal -0.839873 -0.542783 1.30602e-16
     outer loop
       vertex -9.12004 -2.03149 29
       vertex -9.76245 -1.03746 29.2
       vertex -9.76245 -1.03746 29
     endloop
   endfacet
-  facet normal -0.839873 -0.542783 0
+  facet normal -0.839873 -0.542783 1.30602e-16
     outer loop
       vertex -9.76245 -1.03746 29.2
       vertex -9.12004 -2.03149 29
       vertex -9.12004 -2.03149 29.2
-    endloop
-  endfacet
-  facet normal -0.487517 0.873114 0
-    outer loop
-      vertex -6.68286 3.71776 29
-      vertex -8.07845 2.93851 29.2
-      vertex -6.68286 3.71776 29.2
-    endloop
-  endfacet
-  facet normal -0.487517 0.873114 0
-    outer loop
-      vertex -8.07845 2.93851 29.2
-      vertex -6.68286 3.71776 29
-      vertex -8.07845 2.93851 29
     endloop
   endfacet
   facet normal 0 0 1
@@ -7265,42 +7265,42 @@ solid OpenSCAD_Model
       vertex 8.07845 2.93851 29
     endloop
   endfacet
-  facet normal 0.839873 0.542783 0
+  facet normal 0.839873 0.542783 1.30602e-16
     outer loop
       vertex 9.76245 1.03746 29.2
       vertex 9.12004 2.03149 29
       vertex 9.12004 2.03149 29.2
     endloop
   endfacet
-  facet normal 0.839873 0.542783 0
+  facet normal 0.839873 0.542783 1.30602e-16
     outer loop
       vertex 9.12004 2.03149 29
       vertex 9.76245 1.03746 29.2
       vertex 9.76245 1.03746 29
     endloop
   endfacet
-  facet normal 0.978837 0.204644 0
+  facet normal 0.978837 0.204644 -6.41408e-18
     outer loop
       vertex 9.97935 0 29.2
       vertex 9.76245 1.03746 29
       vertex 9.76245 1.03746 29.2
     endloop
   endfacet
-  facet normal 0.978837 0.204644 0
+  facet normal 0.978837 0.204644 -6.41408e-18
     outer loop
       vertex 9.76245 1.03746 29
       vertex 9.97935 0 29.2
       vertex 9.97935 0 29
     endloop
   endfacet
-  facet normal 0.978835 -0.204649 0
+  facet normal 0.978835 -0.204649 2.29808e-17
     outer loop
       vertex 9.70293 -1.01299 29.4
       vertex 9.91472 0 29.2
       vertex 9.91472 0 29.4
     endloop
   endfacet
-  facet normal 0.978835 -0.204649 0
+  facet normal 0.978835 -0.204649 2.29808e-17
     outer loop
       vertex 9.91472 0 29.2
       vertex 9.70293 -1.01299 29.4
@@ -7349,14 +7349,14 @@ solid OpenSCAD_Model
       vertex 4.97647 -4.2737 29.2
     endloop
   endfacet
-  facet normal -0.978835 0.204649 0
+  facet normal -0.978835 0.204649 2.29808e-17
     outer loop
       vertex -9.91472 0 29.2
       vertex -9.70293 1.01299 29.4
       vertex -9.70293 1.01299 29.2
     endloop
   endfacet
-  facet normal -0.978835 0.204649 0
+  facet normal -0.978835 0.204649 2.29808e-17
     outer loop
       vertex -9.70293 1.01299 29.4
       vertex -9.91472 0 29.2
@@ -7377,14 +7377,14 @@ solid OpenSCAD_Model
       vertex 9.07173 -1.98967 29.2
     endloop
   endfacet
-  facet normal -0.978835 -0.204649 0
+  facet normal -0.978835 -0.204649 -2.29808e-17
     outer loop
       vertex -9.70293 -1.01299 29.2
       vertex -9.91472 0 29.4
       vertex -9.91472 0 29.2
     endloop
   endfacet
-  facet normal -0.978835 -0.204649 0
+  facet normal -0.978835 -0.204649 -2.29808e-17
     outer loop
       vertex -9.91472 0 29.4
       vertex -9.70293 -1.01299 29.2
@@ -7405,14 +7405,14 @@ solid OpenSCAD_Model
       vertex -6.6564 -3.66006 29.2
     endloop
   endfacet
-  facet normal -0.839872 0.542785 0
+  facet normal -0.839872 0.542785 -2.01373e-16
     outer loop
       vertex -9.70293 1.01299 29.2
       vertex -9.07173 1.98967 29.4
       vertex -9.07173 1.98967 29.2
     endloop
   endfacet
-  facet normal -0.839872 0.542785 0
+  facet normal -0.839872 0.542785 -2.01373e-16
     outer loop
       vertex -9.07173 1.98967 29.4
       vertex -9.70293 1.01299 29.2
@@ -7496,7 +7496,7 @@ solid OpenSCAD_Model
       vertex -6.6564 3.66006 29.4
     endloop
   endfacet
-  facet normal -0.343066 0.939311 0
+  facet normal -0.343066 0.939311 -9.03658e-17
     outer loop
       vertex -5.1 4.22858 29.3891
       vertex -5.03333 4.25293 29.4
@@ -7517,14 +7517,14 @@ solid OpenSCAD_Model
       vertex -5.16667 4.20422 29.338
     endloop
   endfacet
-  facet normal -0.343101 0.939299 0
+  facet normal -0.343101 0.939299 2.11735e-16
     outer loop
       vertex -6.6564 3.66006 29.2
       vertex -5.23333 4.17987 29.276
       vertex -5.23333 4.17987 29.2
     endloop
   endfacet
-  facet normal -0.343101 0.939299 0
+  facet normal -0.343101 0.939299 8.04594e-17
     outer loop
       vertex -5.23333 4.17987 29.276
       vertex -6.6564 3.66006 29.2
@@ -7545,14 +7545,14 @@ solid OpenSCAD_Model
       vertex 6.6564 -3.66006 29.2
     endloop
   endfacet
-  facet normal 0.839872 -0.542785 0
+  facet normal 0.839872 -0.542785 -2.01373e-16
     outer loop
       vertex 9.07173 -1.98967 29.4
       vertex 9.70293 -1.01299 29.2
       vertex 9.70293 -1.01299 29.4
     endloop
   endfacet
-  facet normal 0.839872 -0.542785 0
+  facet normal 0.839872 -0.542785 -2.01373e-16
     outer loop
       vertex 9.70293 -1.01299 29.2
       vertex 9.07173 -1.98967 29.4
@@ -7629,14 +7629,14 @@ solid OpenSCAD_Model
       vertex 1.04083 -4.91652 29.2
     endloop
   endfacet
-  facet normal -0.839872 -0.542785 0
+  facet normal -0.839872 -0.542785 2.01373e-16
     outer loop
       vertex -9.07173 -1.98967 29.2
       vertex -9.70293 -1.01299 29.4
       vertex -9.70293 -1.01299 29.2
     endloop
   endfacet
-  facet normal -0.839872 -0.542785 0
+  facet normal -0.839872 -0.542785 2.01373e-16
     outer loop
       vertex -9.70293 -1.01299 29.4
       vertex -9.07173 -1.98967 29.2
@@ -8119,42 +8119,42 @@ solid OpenSCAD_Model
       vertex 8.04189 2.88646 29.2
     endloop
   endfacet
-  facet normal 0.839872 0.542785 0
+  facet normal 0.839872 0.542785 2.01373e-16
     outer loop
       vertex 9.70293 1.01299 29.4
       vertex 9.07173 1.98967 29.2
       vertex 9.07173 1.98967 29.4
     endloop
   endfacet
-  facet normal 0.839872 0.542785 0
+  facet normal 0.839872 0.542785 2.01373e-16
     outer loop
       vertex 9.07173 1.98967 29.2
       vertex 9.70293 1.01299 29.4
       vertex 9.70293 1.01299 29.2
     endloop
   endfacet
-  facet normal 0.978835 0.204649 0
+  facet normal 0.978835 0.204649 -2.29808e-17
     outer loop
       vertex 9.91472 0 29.4
       vertex 9.70293 1.01299 29.2
       vertex 9.70293 1.01299 29.4
     endloop
   endfacet
-  facet normal 0.978835 0.204649 0
+  facet normal 0.978835 0.204649 -2.29808e-17
     outer loop
       vertex 9.70293 1.01299 29.2
       vertex 9.91472 0 29.4
       vertex 9.91472 0 29.2
     endloop
   endfacet
-  facet normal 0.978835 -0.204651 0
+  facet normal 0.978835 -0.204651 5.84276e-17
     outer loop
       vertex 9.59329 -0.967972 29.6
       vertex 9.79567 0 29.4
       vertex 9.79567 0 29.6
     endloop
   endfacet
-  facet normal 0.978835 -0.204651 0
+  facet normal 0.978835 -0.204651 5.84276e-17
     outer loop
       vertex 9.79567 0 29.4
       vertex 9.59329 -0.967972 29.6
@@ -8203,14 +8203,14 @@ solid OpenSCAD_Model
       vertex 4.9436 4.16165 29.4
     endloop
   endfacet
-  facet normal -0.106257 0.994339 0
+  facet normal -0.106257 0.994339 -3.90839e-18
     outer loop
       vertex -1.03458 4.8 29.6
       vertex -3.05756 4.58382 29.5267
       vertex -3.05756 4.58382 29.6
     endloop
   endfacet
-  facet normal -0.106257 0.994339 0
+  facet normal -0.106257 0.994339 -2.52632e-18
     outer loop
       vertex -3.05756 4.58382 29.5267
       vertex -1.03458 4.8 29.6
@@ -8231,14 +8231,14 @@ solid OpenSCAD_Model
       vertex 4.9436 -4.16165 29.4
     endloop
   endfacet
-  facet normal -0.978835 0.204651 0
+  facet normal -0.978835 0.204651 5.84276e-17
     outer loop
       vertex -9.79567 0 29.4
       vertex -9.59329 0.967972 29.6
       vertex -9.59329 0.967972 29.4
     endloop
   endfacet
-  facet normal -0.978835 0.204651 0
+  facet normal -0.978835 0.204651 5.84276e-17
     outer loop
       vertex -9.59329 0.967972 29.6
       vertex -9.79567 0 29.4
@@ -8259,14 +8259,14 @@ solid OpenSCAD_Model
       vertex 8.98285 -1.91255 29.4
     endloop
   endfacet
-  facet normal -0.978835 -0.204651 0
+  facet normal -0.978835 -0.204651 -5.84276e-17
     outer loop
       vertex -9.59329 -0.967972 29.4
       vertex -9.79567 0 29.6
       vertex -9.79567 0 29.4
     endloop
   endfacet
-  facet normal -0.978835 -0.204651 0
+  facet normal -0.978835 -0.204651 -5.84276e-17
     outer loop
       vertex -9.79567 0 29.6
       vertex -9.59329 -0.967972 29.4
@@ -8287,14 +8287,14 @@ solid OpenSCAD_Model
       vertex -6.60774 -3.55379 29.4
     endloop
   endfacet
-  facet normal -0.839877 0.542776 0
+  facet normal -0.839877 0.542776 1.08056e-16
     outer loop
       vertex -9.59329 0.967972 29.4
       vertex -8.98285 1.91255 29.6
       vertex -8.98285 1.91255 29.4
     endloop
   endfacet
-  facet normal -0.839877 0.542776 0
+  facet normal -0.839877 0.542776 1.08056e-16
     outer loop
       vertex -8.98285 1.91255 29.6
       vertex -9.59329 0.967972 29.4
@@ -8392,7 +8392,7 @@ solid OpenSCAD_Model
       vertex -4.96667 4.15323 29.4889
     endloop
   endfacet
-  facet normal -0.342854 0.939389 0
+  facet normal -0.342854 0.939389 -1.90072e-18
     outer loop
       vertex -4.96667 4.15323 29.4889
       vertex -4.9436 4.16165 29.6
@@ -8413,14 +8413,14 @@ solid OpenSCAD_Model
       vertex -6.60774 3.55379 29.6
     endloop
   endfacet
-  facet normal -0.343097 0.9393 0
+  facet normal -0.343097 0.9393 -2.88648e-16
     outer loop
       vertex -6.60774 3.55379 29.4
       vertex -5.1 4.10452 29.4121
       vertex -5.1 4.10452 29.4
     endloop
   endfacet
-  facet normal -0.343097 0.9393 0
+  facet normal -0.343097 0.9393 -1.74632e-17
     outer loop
       vertex -5.1 4.10452 29.4121
       vertex -6.60774 3.55379 29.4
@@ -8441,14 +8441,14 @@ solid OpenSCAD_Model
       vertex 6.60774 -3.55379 29.4
     endloop
   endfacet
-  facet normal 0.839877 -0.542776 0
+  facet normal 0.839877 -0.542776 1.08056e-16
     outer loop
       vertex 8.98285 -1.91255 29.6
       vertex 9.59329 -0.967972 29.4
       vertex 9.59329 -0.967972 29.6
     endloop
   endfacet
-  facet normal 0.839877 -0.542776 0
+  facet normal 0.839877 -0.542776 1.08056e-16
     outer loop
       vertex 9.59329 -0.967972 29.4
       vertex 8.98285 -1.91255 29.6
@@ -8467,6 +8467,20 @@ solid OpenSCAD_Model
       vertex -8.98285 1.91255 29.6
       vertex -7.97447 2.79065 29.4
       vertex -8.98285 1.91255 29.4
+    endloop
+  endfacet
+  facet normal 0.487519 -0.873112 0
+    outer loop
+      vertex 6.60774 -3.55379 29.4
+      vertex 7.97447 -2.79065 29.6
+      vertex 6.60774 -3.55379 29.6
+    endloop
+  endfacet
+  facet normal 0.487519 -0.873112 0
+    outer loop
+      vertex 7.97447 -2.79065 29.6
+      vertex 6.60774 -3.55379 29.4
+      vertex 7.97447 -2.79065 29.4
     endloop
   endfacet
   facet normal -0.218387 0.975862 0
@@ -8525,7 +8539,7 @@ solid OpenSCAD_Model
       vertex -4.5 4.26095 29.5865
     endloop
   endfacet
-  facet normal -0.218433 0.975852 0
+  facet normal -0.218433 0.975852 -2.40411e-16
     outer loop
       vertex -4.43333 4.27587 29.5837
       vertex -3.05756 4.58382 29.6
@@ -8567,39 +8581,25 @@ solid OpenSCAD_Model
       vertex -4.83333 4.18633 29.5422
     endloop
   endfacet
-  facet normal -0.218447 0.975849 0
+  facet normal -0.218447 0.975849 4.90344e-18
     outer loop
       vertex -4.9 4.17141 29.5182
       vertex -4.9436 4.16165 29.4874
       vertex -4.9436 4.16165 29.6
     endloop
   endfacet
-  facet normal -0.218447 0.975849 0
+  facet normal -0.218447 0.975849 1.69364e-17
     outer loop
       vertex -4.9436 4.16165 29.4874
       vertex -4.9 4.17141 29.5182
       vertex -4.9 4.17141 29.4856
     endloop
   endfacet
-  facet normal -0.218526 0.975831 0
+  facet normal -0.218526 0.975831 -5.99892e-16
     outer loop
       vertex -4.56667 4.24602 29.587
       vertex -4.5 4.26095 29.5865
       vertex -4.5 4.26095 29.5843
-    endloop
-  endfacet
-  facet normal 0.487519 -0.873112 0
-    outer loop
-      vertex 6.60774 -3.55379 29.4
-      vertex 7.97447 -2.79065 29.6
-      vertex 6.60774 -3.55379 29.6
-    endloop
-  endfacet
-  facet normal 0.487519 -0.873112 0
-    outer loop
-      vertex 7.97447 -2.79065 29.6
-      vertex 6.60774 -3.55379 29.4
-      vertex 7.97447 -2.79065 29.4
     endloop
   endfacet
   facet normal -0.218434 -0.975852 0
@@ -8644,14 +8644,14 @@ solid OpenSCAD_Model
       vertex 1.03458 -4.8 29.4
     endloop
   endfacet
-  facet normal -0.839877 -0.542776 0
+  facet normal -0.839877 -0.542776 -1.08056e-16
     outer loop
       vertex -8.98285 -1.91255 29.4
       vertex -9.59329 -0.967972 29.6
       vertex -9.59329 -0.967972 29.4
     endloop
   endfacet
-  facet normal -0.839877 -0.542776 0
+  facet normal -0.839877 -0.542776 -1.08056e-16
     outer loop
       vertex -9.59329 -0.967972 29.6
       vertex -8.98285 -1.91255 29.4
@@ -9155,7 +9155,7 @@ solid OpenSCAD_Model
       vertex -4.43333 4.18817 29.6
     endloop
   endfacet
-  facet normal 0.218387 0.975862 0
+  facet normal 0.218387 0.975862 2.9522e-16
     outer loop
       vertex 3.56667 4.46986 29.5455
       vertex 3.5 4.48478 29.5428
@@ -9246,7 +9246,7 @@ solid OpenSCAD_Model
       vertex 3.5 4.48478 29.545
     endloop
   endfacet
-  facet normal 0.218454 0.975847 0
+  facet normal 0.218454 0.975847 1.11591e-16
     outer loop
       vertex 3.43333 4.4997 29.5423
       vertex 3.05756 4.58382 29.5267
@@ -9316,28 +9316,28 @@ solid OpenSCAD_Model
       vertex 7.97447 2.79065 29.4
     endloop
   endfacet
-  facet normal 0.839877 0.542776 0
+  facet normal 0.839877 0.542776 -1.08056e-16
     outer loop
       vertex 9.59329 0.967972 29.6
       vertex 8.98285 1.91255 29.4
       vertex 8.98285 1.91255 29.6
     endloop
   endfacet
-  facet normal 0.839877 0.542776 0
+  facet normal 0.839877 0.542776 -1.08056e-16
     outer loop
       vertex 8.98285 1.91255 29.4
       vertex 9.59329 0.967972 29.6
       vertex 9.59329 0.967972 29.4
     endloop
   endfacet
-  facet normal 0.978835 0.204651 0
+  facet normal 0.978835 0.204651 -5.84276e-17
     outer loop
       vertex 9.79567 0 29.6
       vertex 9.59329 0.967972 29.4
       vertex 9.59329 0.967972 29.6
     endloop
   endfacet
-  facet normal 0.978835 0.204651 0
+  facet normal 0.978835 0.204651 -5.84276e-17
     outer loop
       vertex 9.59329 0.967972 29.4
       vertex 9.79567 0 29.6
@@ -9484,14 +9484,14 @@ solid OpenSCAD_Model
       vertex -6.52411 -3.37141 29.6
     endloop
   endfacet
-  facet normal -0.839873 0.542782 0
+  facet normal -0.839873 0.542782 -2.32785e-16
     outer loop
       vertex -9.40514 0.890625 29.6
       vertex -8.83014 1.78035 29.8
       vertex -8.83014 1.78035 29.6
     endloop
   endfacet
-  facet normal -0.839873 0.542782 0
+  facet normal -0.839873 0.542782 -2.32785e-16
     outer loop
       vertex -8.83014 1.78035 29.8
       vertex -9.40514 0.890625 29.6
@@ -9596,14 +9596,14 @@ solid OpenSCAD_Model
       vertex 6.52411 -3.37141 29.6
     endloop
   endfacet
-  facet normal 0.839873 -0.542782 0
+  facet normal 0.839873 -0.542782 -2.32785e-16
     outer loop
       vertex 8.83014 -1.78035 29.8
       vertex 9.40514 -0.890625 29.6
       vertex 9.40514 -0.890625 29.8
     endloop
   endfacet
-  facet normal 0.839873 -0.542782 0
+  facet normal 0.839873 -0.542782 -2.32785e-16
     outer loop
       vertex 9.40514 -0.890625 29.6
       vertex 8.83014 -1.78035 29.8
@@ -9680,7 +9680,7 @@ solid OpenSCAD_Model
       vertex -4.43333 4.07092 29.6217
     endloop
   endfacet
-  facet normal -0.218429 0.975853 0
+  facet normal -0.218429 0.975853 -2.92642e-17
     outer loop
       vertex -3.90952 4.18817 29.6
       vertex -3.02507 4.38614 29.8
@@ -9701,21 +9701,21 @@ solid OpenSCAD_Model
       vertex -4.63333 4.02615 29.621
     endloop
   endfacet
-  facet normal -0.218432 0.975852 0
+  facet normal -0.218432 0.975852 2.3958e-16
     outer loop
       vertex -4.88719 3.96933 29.6
       vertex -4.7 4.01123 29.6122
       vertex -4.7 4.01123 29.6
     endloop
   endfacet
-  facet normal -0.218432 0.975852 0
+  facet normal -0.218432 0.975852 1.46144e-17
     outer loop
       vertex -4.7 4.01123 29.6122
       vertex -4.88719 3.96933 29.6
       vertex -4.88719 3.96933 29.8
     endloop
   endfacet
-  facet normal -0.218526 0.975831 0
+  facet normal -0.218526 0.975831 -6.84646e-16
     outer loop
       vertex -4.56667 4.04107 29.625
       vertex -4.5 4.056 29.6245
@@ -9764,14 +9764,14 @@ solid OpenSCAD_Model
       vertex 1.0239 -4.60001 29.6
     endloop
   endfacet
-  facet normal -0.839873 -0.542782 0
+  facet normal -0.839873 -0.542782 2.32785e-16
     outer loop
       vertex -8.83014 -1.78035 29.6
       vertex -9.40514 -0.890625 29.8
       vertex -9.40514 -0.890625 29.6
     endloop
   endfacet
-  facet normal -0.839873 -0.542782 0
+  facet normal -0.839873 -0.542782 2.32785e-16
     outer loop
       vertex -9.40514 -0.890625 29.8
       vertex -8.83014 -1.78035 29.6
@@ -10226,14 +10226,14 @@ solid OpenSCAD_Model
       vertex 7.85887 2.62613 29.6
     endloop
   endfacet
-  facet normal 0.839873 0.542782 0
+  facet normal 0.839873 0.542782 2.32785e-16
     outer loop
       vertex 9.40514 0.890625 29.8
       vertex 8.83014 1.78035 29.6
       vertex 8.83014 1.78035 29.8
     endloop
   endfacet
-  facet normal 0.839873 0.542782 0
+  facet normal 0.839873 0.542782 2.32785e-16
     outer loop
       vertex 8.83014 1.78035 29.6
       vertex 9.40514 0.890625 29.8
@@ -10254,32 +10254,18 @@ solid OpenSCAD_Model
       vertex 9.59134 0 29.6
     endloop
   endfacet
-  facet normal 0.978836 -0.204646 0
+  facet normal 0.978836 -0.204646 2.60497e-17
     outer loop
       vertex 8.84068 -0.65863 30
       vertex 8.97838 0 29.8
       vertex 8.97838 0 30
     endloop
   endfacet
-  facet normal 0.978836 -0.204646 0
+  facet normal 0.978836 -0.204646 2.60497e-17
     outer loop
       vertex 8.97838 0 29.8
       vertex 8.84068 -0.65863 30
       vertex 8.84068 -0.65863 29.8
-    endloop
-  endfacet
-  facet normal -0.487515 0.873115 0
-    outer loop
-      vertex -6.27338 2.82422 29.8
-      vertex -7.51184 2.13271 30
-      vertex -6.27338 2.82422 30
-    endloop
-  endfacet
-  facet normal -0.487515 0.873115 0
-    outer loop
-      vertex -7.51184 2.13271 30
-      vertex -6.27338 2.82422 29.8
-      vertex -7.51184 2.13271 29.8
     endloop
   endfacet
   facet normal 0 1 -0
@@ -10338,14 +10324,14 @@ solid OpenSCAD_Model
       vertex 4.718 -3.39236 29.8
     endloop
   endfacet
-  facet normal -0.978836 0.204646 0
+  facet normal -0.978836 0.204646 2.60497e-17
     outer loop
       vertex -8.97838 0 29.8
       vertex -8.84068 0.65863 30
       vertex -8.84068 0.65863 29.8
     endloop
   endfacet
-  facet normal -0.978836 0.204646 0
+  facet normal -0.978836 0.204646 2.60497e-17
     outer loop
       vertex -8.84068 0.65863 30
       vertex -8.97838 0 29.8
@@ -10366,14 +10352,14 @@ solid OpenSCAD_Model
       vertex 8.37224 -1.38347 29.8
     endloop
   endfacet
-  facet normal -0.978836 -0.204646 0
+  facet normal -0.978836 -0.204646 -2.60497e-17
     outer loop
       vertex -8.84068 -0.65863 29.8
       vertex -8.97838 0 30
       vertex -8.97838 0 29.8
     endloop
   endfacet
-  facet normal -0.978836 -0.204646 0
+  facet normal -0.978836 -0.204646 -2.60497e-17
     outer loop
       vertex -8.97838 0 30
       vertex -8.84068 -0.65863 29.8
@@ -10394,14 +10380,14 @@ solid OpenSCAD_Model
       vertex -6.27338 -2.82422 29.8
     endloop
   endfacet
-  facet normal -0.839873 0.542782 0
+  facet normal -0.839873 0.542782 1.02141e-16
     outer loop
       vertex -8.84068 0.65863 29.8
       vertex -8.37224 1.38347 30
       vertex -8.37224 1.38347 29.8
     endloop
   endfacet
-  facet normal -0.839873 0.542782 0
+  facet normal -0.839873 0.542782 1.02141e-16
     outer loop
       vertex -8.37224 1.38347 30
       vertex -8.84068 0.65863 29.8
@@ -10506,14 +10492,14 @@ solid OpenSCAD_Model
       vertex 6.27338 -2.82422 29.8
     endloop
   endfacet
-  facet normal 0.839873 -0.542782 0
+  facet normal 0.839873 -0.542782 1.02141e-16
     outer loop
       vertex 8.37224 -1.38347 30
       vertex 8.84068 -0.65863 29.8
       vertex 8.84068 -0.65863 30
     endloop
   endfacet
-  facet normal 0.839873 -0.542782 0
+  facet normal 0.839873 -0.542782 1.02141e-16
     outer loop
       vertex 8.84068 -0.65863 29.8
       vertex 8.37224 -1.38347 30
@@ -10604,18 +10590,32 @@ solid OpenSCAD_Model
       vertex 0.991989 -4 29.8
     endloop
   endfacet
-  facet normal -0.839873 -0.542782 0
+  facet normal -0.839873 -0.542782 -1.02141e-16
     outer loop
       vertex -8.37224 -1.38347 29.8
       vertex -8.84068 -0.65863 30
       vertex -8.84068 -0.65863 29.8
     endloop
   endfacet
-  facet normal -0.839873 -0.542782 0
+  facet normal -0.839873 -0.542782 -1.02141e-16
     outer loop
       vertex -8.84068 -0.65863 30
       vertex -8.37224 -1.38347 29.8
       vertex -8.37224 -1.38347 30
+    endloop
+  endfacet
+  facet normal -0.487515 0.873115 0
+    outer loop
+      vertex -6.27338 2.82422 29.8
+      vertex -7.51184 2.13271 30
+      vertex -6.27338 2.82422 30
+    endloop
+  endfacet
+  facet normal -0.487515 0.873115 0
+    outer loop
+      vertex -7.51184 2.13271 30
+      vertex -6.27338 2.82422 29.8
+      vertex -7.51184 2.13271 29.8
     endloop
   endfacet
   facet normal 0 0 1
@@ -11262,28 +11262,28 @@ solid OpenSCAD_Model
       vertex 7.51184 2.13271 29.8
     endloop
   endfacet
-  facet normal 0.839873 0.542782 0
+  facet normal 0.839873 0.542782 -1.02141e-16
     outer loop
       vertex 8.84068 0.65863 30
       vertex 8.37224 1.38347 29.8
       vertex 8.37224 1.38347 30
     endloop
   endfacet
-  facet normal 0.839873 0.542782 0
+  facet normal 0.839873 0.542782 -1.02141e-16
     outer loop
       vertex 8.37224 1.38347 29.8
       vertex 8.84068 0.65863 30
       vertex 8.84068 0.65863 29.8
     endloop
   endfacet
-  facet normal 0.978836 0.204646 0
+  facet normal 0.978836 0.204646 -2.60497e-17
     outer loop
       vertex 8.97838 0 30
       vertex 8.84068 0.65863 29.8
       vertex 8.84068 0.65863 30
     endloop
   endfacet
-  facet normal 0.978836 0.204646 0
+  facet normal 0.978836 0.204646 -2.60497e-17
     outer loop
       vertex 8.84068 0.65863 29.8
       vertex 8.97838 0 30
@@ -12074,32 +12074,18 @@ solid OpenSCAD_Model
       vertex -3.09016 4.78146 1
     endloop
   endfacet
-  facet normal 0.978837 -0.204644 0
+  facet normal 0.978837 -0.204644 6.41405e-18
     outer loop
       vertex 9.76245 -1.03746 1
       vertex 9.97935 0 0.799999
       vertex 9.97935 0 1
     endloop
   endfacet
-  facet normal 0.978837 -0.204644 0
+  facet normal 0.978837 -0.204644 6.41405e-18
     outer loop
       vertex 9.97935 0 0.799999
       vertex 9.76245 -1.03746 1
       vertex 9.76245 -1.03746 0.799999
-    endloop
-  endfacet
-  facet normal -0.487517 0.873114 0
-    outer loop
-      vertex -6.68286 3.71776 0.799999
-      vertex -8.07845 2.93851 1
-      vertex -6.68286 3.71776 1
-    endloop
-  endfacet
-  facet normal -0.487517 0.873114 0
-    outer loop
-      vertex -8.07845 2.93851 1
-      vertex -6.68286 3.71776 0.799999
-      vertex -8.07845 2.93851 0.799999
     endloop
   endfacet
   facet normal 0 1 -0
@@ -12158,14 +12144,14 @@ solid OpenSCAD_Model
       vertex 4.99426 -4.33455 0.799999
     endloop
   endfacet
-  facet normal -0.978837 0.204644 0
+  facet normal -0.978837 0.204644 6.41405e-18
     outer loop
       vertex -9.97935 0 0.799999
       vertex -9.76245 1.03746 1
       vertex -9.76245 1.03746 0.799999
     endloop
   endfacet
-  facet normal -0.978837 0.204644 0
+  facet normal -0.978837 0.204644 6.41405e-18
     outer loop
       vertex -9.76245 1.03746 1
       vertex -9.97935 0 0.799999
@@ -12186,14 +12172,14 @@ solid OpenSCAD_Model
       vertex 9.12004 -2.03149 0.799999
     endloop
   endfacet
-  facet normal -0.978837 -0.204644 0
+  facet normal -0.978837 -0.204644 -6.41405e-18
     outer loop
       vertex -9.76245 -1.03746 0.799999
       vertex -9.97935 0 1
       vertex -9.97935 0 0.799999
     endloop
   endfacet
-  facet normal -0.978837 -0.204644 0
+  facet normal -0.978837 -0.204644 -6.41405e-18
     outer loop
       vertex -9.97935 0 1
       vertex -9.76245 -1.03746 0.799999
@@ -12214,14 +12200,14 @@ solid OpenSCAD_Model
       vertex -6.68286 -3.71776 0.799999
     endloop
   endfacet
-  facet normal -0.839873 0.542783 0
+  facet normal -0.839873 0.542783 -1.30602e-16
     outer loop
       vertex -9.76245 1.03746 0.799999
       vertex -9.12004 2.03149 1
       vertex -9.12004 2.03149 0.799999
     endloop
   endfacet
-  facet normal -0.839873 0.542783 0
+  facet normal -0.839873 0.542783 -1.30602e-16
     outer loop
       vertex -9.12004 2.03149 1
       vertex -9.76245 1.03746 0.799999
@@ -12326,14 +12312,14 @@ solid OpenSCAD_Model
       vertex 6.68286 -3.71776 0.799999
     endloop
   endfacet
-  facet normal 0.839873 -0.542783 0
+  facet normal 0.839873 -0.542783 -1.30602e-16
     outer loop
       vertex 9.12004 -2.03149 1
       vertex 9.76245 -1.03746 0.799999
       vertex 9.76245 -1.03746 1
     endloop
   endfacet
-  facet normal 0.839873 -0.542783 0
+  facet normal 0.839873 -0.542783 -1.30602e-16
     outer loop
       vertex 9.76245 -1.03746 0.799999
       vertex 9.12004 -2.03149 1
@@ -12352,20 +12338,6 @@ solid OpenSCAD_Model
       vertex -9.12004 2.03149 1
       vertex -8.07845 2.93851 0.799999
       vertex -9.12004 2.03149 0.799999
-    endloop
-  endfacet
-  facet normal -0.218431 0.975852 0
-    outer loop
-      vertex -3.08696 4.76147 0.799999
-      vertex -4.5 4.44518 1
-      vertex -3.08696 4.76147 1
-    endloop
-  endfacet
-  facet normal -0.218431 0.975852 0
-    outer loop
-      vertex -4.5 4.44518 1
-      vertex -3.08696 4.76147 0.799999
-      vertex -4.5 4.44518 0.799999
     endloop
   endfacet
   facet normal 0 0 -1
@@ -12816,6 +12788,20 @@ solid OpenSCAD_Model
       vertex 8.07845 -2.93851 0.799999
     endloop
   endfacet
+  facet normal -0.218431 0.975852 0
+    outer loop
+      vertex -3.08696 4.76147 0.799999
+      vertex -4.5 4.44518 1
+      vertex -3.08696 4.76147 1
+    endloop
+  endfacet
+  facet normal -0.218431 0.975852 0
+    outer loop
+      vertex -4.5 4.44518 1
+      vertex -3.08696 4.76147 0.799999
+      vertex -4.5 4.44518 0.799999
+    endloop
+  endfacet
   facet normal -0.21843 -0.975853 0
     outer loop
       vertex -4.99426 -4.33455 0.799999
@@ -12858,18 +12844,32 @@ solid OpenSCAD_Model
       vertex 1.04413 -4.9798 0.799999
     endloop
   endfacet
-  facet normal -0.839873 -0.542783 0
+  facet normal -0.839873 -0.542783 1.30602e-16
     outer loop
       vertex -9.12004 -2.03149 0.799999
       vertex -9.76245 -1.03746 1
       vertex -9.76245 -1.03746 0.799999
     endloop
   endfacet
-  facet normal -0.839873 -0.542783 0
+  facet normal -0.839873 -0.542783 1.30602e-16
     outer loop
       vertex -9.76245 -1.03746 1
       vertex -9.12004 -2.03149 0.799999
       vertex -9.12004 -2.03149 1
+    endloop
+  endfacet
+  facet normal -0.487517 0.873114 0
+    outer loop
+      vertex -6.68286 3.71776 0.799999
+      vertex -8.07845 2.93851 1
+      vertex -6.68286 3.71776 1
+    endloop
+  endfacet
+  facet normal -0.487517 0.873114 0
+    outer loop
+      vertex -8.07845 2.93851 1
+      vertex -6.68286 3.71776 0.799999
+      vertex -8.07845 2.93851 0.799999
     endloop
   endfacet
   facet normal 0.218437 0.975851 -0
@@ -12914,42 +12914,42 @@ solid OpenSCAD_Model
       vertex 8.07845 2.93851 0.799999
     endloop
   endfacet
-  facet normal 0.839873 0.542783 0
+  facet normal 0.839873 0.542783 1.30602e-16
     outer loop
       vertex 9.76245 1.03746 1
       vertex 9.12004 2.03149 0.799999
       vertex 9.12004 2.03149 1
     endloop
   endfacet
-  facet normal 0.839873 0.542783 0
+  facet normal 0.839873 0.542783 1.30602e-16
     outer loop
       vertex 9.12004 2.03149 0.799999
       vertex 9.76245 1.03746 1
       vertex 9.76245 1.03746 0.799999
     endloop
   endfacet
-  facet normal 0.978837 0.204644 0
+  facet normal 0.978837 0.204644 -6.41405e-18
     outer loop
       vertex 9.97935 0 1
       vertex 9.76245 1.03746 0.799999
       vertex 9.76245 1.03746 1
     endloop
   endfacet
-  facet normal 0.978837 0.204644 0
+  facet normal 0.978837 0.204644 -6.41405e-18
     outer loop
       vertex 9.76245 1.03746 0.799999
       vertex 9.97935 0 1
       vertex 9.97935 0 0.799999
     endloop
   endfacet
-  facet normal 0.978835 -0.204649 0
+  facet normal 0.978835 -0.204649 2.29808e-17
     outer loop
       vertex 9.70293 -1.01299 0.799999
       vertex 9.91472 0 0.599999
       vertex 9.91472 0 0.799999
     endloop
   endfacet
-  facet normal 0.978835 -0.204649 0
+  facet normal 0.978835 -0.204649 2.29808e-17
     outer loop
       vertex 9.91472 0 0.599999
       vertex 9.70293 -1.01299 0.799999
@@ -13026,14 +13026,14 @@ solid OpenSCAD_Model
       vertex 4.97647 -4.2737 0.599999
     endloop
   endfacet
-  facet normal -0.978835 0.204649 0
+  facet normal -0.978835 0.204649 2.29808e-17
     outer loop
       vertex -9.91472 0 0.599999
       vertex -9.70293 1.01299 0.799999
       vertex -9.70293 1.01299 0.599999
     endloop
   endfacet
-  facet normal -0.978835 0.204649 0
+  facet normal -0.978835 0.204649 2.29808e-17
     outer loop
       vertex -9.70293 1.01299 0.799999
       vertex -9.91472 0 0.599999
@@ -13054,14 +13054,14 @@ solid OpenSCAD_Model
       vertex 9.07173 -1.98967 0.599999
     endloop
   endfacet
-  facet normal -0.978835 -0.204649 0
+  facet normal -0.978835 -0.204649 -2.29808e-17
     outer loop
       vertex -9.70293 -1.01299 0.599999
       vertex -9.91472 0 0.799999
       vertex -9.91472 0 0.599999
     endloop
   endfacet
-  facet normal -0.978835 -0.204649 0
+  facet normal -0.978835 -0.204649 -2.29808e-17
     outer loop
       vertex -9.91472 0 0.799999
       vertex -9.70293 -1.01299 0.599999
@@ -13082,14 +13082,14 @@ solid OpenSCAD_Model
       vertex -6.6564 -3.66006 0.599999
     endloop
   endfacet
-  facet normal -0.839872 0.542785 0
+  facet normal -0.839872 0.542785 -2.01373e-16
     outer loop
       vertex -9.70293 1.01299 0.599999
       vertex -9.07173 1.98967 0.799999
       vertex -9.07173 1.98967 0.599999
     endloop
   endfacet
-  facet normal -0.839872 0.542785 0
+  facet normal -0.839872 0.542785 -2.01373e-16
     outer loop
       vertex -9.07173 1.98967 0.799999
       vertex -9.70293 1.01299 0.599999
@@ -13187,7 +13187,7 @@ solid OpenSCAD_Model
       vertex -5.36667 4.13117 0.599999
     endloop
   endfacet
-  facet normal -0.343104 0.939297 0
+  facet normal -0.343104 0.939297 -1.65006e-16
     outer loop
       vertex -5.43333 4.10682 0.640991
       vertex -6.6564 3.66006 0.599999
@@ -13208,14 +13208,14 @@ solid OpenSCAD_Model
       vertex 6.6564 -3.66006 0.599999
     endloop
   endfacet
-  facet normal 0.839872 -0.542785 0
+  facet normal 0.839872 -0.542785 -2.01373e-16
     outer loop
       vertex 9.07173 -1.98967 0.799999
       vertex 9.70293 -1.01299 0.599999
       vertex 9.70293 -1.01299 0.799999
     endloop
   endfacet
-  facet normal 0.839872 -0.542785 0
+  facet normal 0.839872 -0.542785 -2.01373e-16
     outer loop
       vertex 9.70293 -1.01299 0.599999
       vertex 9.07173 -1.98967 0.799999
@@ -13740,21 +13740,21 @@ solid OpenSCAD_Model
       vertex 1.04083 -4.91652 0.599999
     endloop
   endfacet
-  facet normal -0.839872 -0.542785 0
+  facet normal -0.839872 -0.542785 2.01373e-16
     outer loop
       vertex -9.07173 -1.98967 0.599999
       vertex -9.70293 -1.01299 0.799999
       vertex -9.70293 -1.01299 0.599999
     endloop
   endfacet
-  facet normal -0.839872 -0.542785 0
+  facet normal -0.839872 -0.542785 2.01373e-16
     outer loop
       vertex -9.70293 -1.01299 0.799999
       vertex -9.07173 -1.98967 0.599999
       vertex -9.07173 -1.98967 0.799999
     endloop
   endfacet
-  facet normal 0.218424 0.975854 0
+  facet normal 0.218424 0.975854 7.76594e-17
     outer loop
       vertex 4.97647 4.2737 0.799999
       vertex 4.43333 4.39527 0.640991
@@ -13775,7 +13775,7 @@ solid OpenSCAD_Model
       vertex 4.97647 4.2737 0.599999
     endloop
   endfacet
-  facet normal 0.218418 0.975855 0
+  facet normal 0.218418 0.975855 6.24123e-18
     outer loop
       vertex 4.43333 4.39527 0.640991
       vertex 4.36667 4.41019 0.599999
@@ -13810,42 +13810,42 @@ solid OpenSCAD_Model
       vertex 8.04189 2.88646 0.599999
     endloop
   endfacet
-  facet normal 0.839872 0.542785 0
+  facet normal 0.839872 0.542785 2.01373e-16
     outer loop
       vertex 9.70293 1.01299 0.799999
       vertex 9.07173 1.98967 0.599999
       vertex 9.07173 1.98967 0.799999
     endloop
   endfacet
-  facet normal 0.839872 0.542785 0
+  facet normal 0.839872 0.542785 2.01373e-16
     outer loop
       vertex 9.07173 1.98967 0.599999
       vertex 9.70293 1.01299 0.799999
       vertex 9.70293 1.01299 0.599999
     endloop
   endfacet
-  facet normal 0.978835 0.204649 0
+  facet normal 0.978835 0.204649 -2.29808e-17
     outer loop
       vertex 9.91472 0 0.799999
       vertex 9.70293 1.01299 0.599999
       vertex 9.70293 1.01299 0.799999
     endloop
   endfacet
-  facet normal 0.978835 0.204649 0
+  facet normal 0.978835 0.204649 -2.29808e-17
     outer loop
       vertex 9.70293 1.01299 0.599999
       vertex 9.91472 0 0.799999
       vertex 9.91472 0 0.599999
     endloop
   endfacet
-  facet normal 0.978835 -0.204651 0
+  facet normal 0.978835 -0.204651 5.84278e-17
     outer loop
       vertex 9.59329 -0.967972 0.599999
       vertex 9.79567 0 0.4
       vertex 9.79567 0 0.599999
     endloop
   endfacet
-  facet normal 0.978835 -0.204651 0
+  facet normal 0.978835 -0.204651 5.84278e-17
     outer loop
       vertex 9.79567 0 0.4
       vertex 9.59329 -0.967972 0.599999
@@ -13922,14 +13922,14 @@ solid OpenSCAD_Model
       vertex 4.9436 -4.16165 0.4
     endloop
   endfacet
-  facet normal -0.978835 0.204651 0
+  facet normal -0.978835 0.204651 5.84278e-17
     outer loop
       vertex -9.79567 0 0.4
       vertex -9.59329 0.967972 0.599999
       vertex -9.59329 0.967972 0.4
     endloop
   endfacet
-  facet normal -0.978835 0.204651 0
+  facet normal -0.978835 0.204651 5.84278e-17
     outer loop
       vertex -9.59329 0.967972 0.599999
       vertex -9.79567 0 0.4
@@ -13950,14 +13950,14 @@ solid OpenSCAD_Model
       vertex 8.98285 -1.91255 0.4
     endloop
   endfacet
-  facet normal -0.978835 -0.204651 0
+  facet normal -0.978835 -0.204651 -5.84278e-17
     outer loop
       vertex -9.59329 -0.967972 0.4
       vertex -9.79567 0 0.599999
       vertex -9.79567 0 0.4
     endloop
   endfacet
-  facet normal -0.978835 -0.204651 0
+  facet normal -0.978835 -0.204651 -5.84278e-17
     outer loop
       vertex -9.79567 0 0.599999
       vertex -9.59329 -0.967972 0.4
@@ -13978,14 +13978,14 @@ solid OpenSCAD_Model
       vertex -6.60774 -3.55379 0.4
     endloop
   endfacet
-  facet normal -0.839877 0.542776 0
+  facet normal -0.839877 0.542776 1.08056e-16
     outer loop
       vertex -9.59329 0.967972 0.4
       vertex -8.98285 1.91255 0.599999
       vertex -8.98285 1.91255 0.4
     endloop
   endfacet
-  facet normal -0.839877 0.542776 0
+  facet normal -0.839877 0.542776 1.08056e-16
     outer loop
       vertex -8.98285 1.91255 0.599999
       vertex -9.59329 0.967972 0.4
@@ -14083,7 +14083,7 @@ solid OpenSCAD_Model
       vertex -5.3 4.03147 0.4
     endloop
   endfacet
-  facet normal -0.343101 0.939299 0
+  facet normal -0.343101 0.939299 -1.26126e-16
     outer loop
       vertex -5.36667 4.00712 0.501114
       vertex -6.60774 3.55379 0.4
@@ -14104,14 +14104,14 @@ solid OpenSCAD_Model
       vertex 6.60774 -3.55379 0.4
     endloop
   endfacet
-  facet normal 0.839877 -0.542776 0
+  facet normal 0.839877 -0.542776 1.08056e-16
     outer loop
       vertex 8.98285 -1.91255 0.599999
       vertex 9.59329 -0.967972 0.4
       vertex 9.59329 -0.967972 0.599999
     endloop
   endfacet
-  facet normal 0.839877 -0.542776 0
+  facet normal 0.839877 -0.542776 1.08056e-16
     outer loop
       vertex 9.59329 -0.967972 0.4
       vertex 8.98285 -1.91255 0.599999
@@ -14132,74 +14132,18 @@ solid OpenSCAD_Model
       vertex -8.98285 1.91255 0.4
     endloop
   endfacet
-  facet normal 0 0 -1
+  facet normal -0.218431 0.975852 0
     outer loop
-      vertex 3.02507 4.38614 0.4
-      vertex 3.56667 4.46986 0.4
-      vertex 3.56667 4.26491 0.4
-    endloop
-  endfacet
-  facet normal -0 0 -1
-    outer loop
-      vertex 3.56667 4.46986 0.4
-      vertex 3.02507 4.38614 0.4
-      vertex 3.05756 4.58382 0.4
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 3.02507 4.38614 0.4
-      vertex 1.03458 4.8 0.4
-      vertex 3.05756 4.58382 0.4
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex 1.0239 4.60001 0.4
-      vertex 1.03458 4.8 0.4
-      vertex 3.02507 4.38614 0.4
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex -1.0239 4.60001 0.4
-      vertex 1.03458 4.8 0.4
-      vertex 1.0239 4.60001 0.4
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex -1.0239 4.60001 0.4
-      vertex -1.03458 4.8 0.4
-      vertex 1.03458 4.8 0.4
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex -3.02507 4.38614 0.4
-      vertex -1.03458 4.8 0.4
-      vertex -1.0239 4.60001 0.4
-    endloop
-  endfacet
-  facet normal 0 0 -1
-    outer loop
-      vertex -3.02507 4.38614 0.4
       vertex -3.05756 4.58382 0.4
-      vertex -1.03458 4.8 0.4
+      vertex -4.5 4.26095 0.599999
+      vertex -3.05756 4.58382 0.599999
     endloop
   endfacet
-  facet normal 0 0 -1
+  facet normal -0.218431 0.975852 0
     outer loop
-      vertex -4.5 4.26095 0.4
-      vertex -3.02507 4.38614 0.4
-      vertex -4.5 4.056 0.4
-    endloop
-  endfacet
-  facet normal -0 0 -1
-    outer loop
-      vertex -3.02507 4.38614 0.4
-      vertex -4.5 4.26095 0.4
+      vertex -4.5 4.26095 0.599999
       vertex -3.05756 4.58382 0.4
+      vertex -4.5 4.26095 0.4
     endloop
   endfacet
   facet normal 0 0 -1
@@ -14566,6 +14510,76 @@ solid OpenSCAD_Model
       vertex -9.59329 0.967972 0.4
     endloop
   endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 3.02507 4.38614 0.4
+      vertex 3.56667 4.46986 0.4
+      vertex 3.56667 4.26491 0.4
+    endloop
+  endfacet
+  facet normal -0 0 -1
+    outer loop
+      vertex 3.56667 4.46986 0.4
+      vertex 3.02507 4.38614 0.4
+      vertex 3.05756 4.58382 0.4
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 3.02507 4.38614 0.4
+      vertex 1.03458 4.8 0.4
+      vertex 3.05756 4.58382 0.4
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 1.0239 4.60001 0.4
+      vertex 1.03458 4.8 0.4
+      vertex 3.02507 4.38614 0.4
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex -1.0239 4.60001 0.4
+      vertex 1.03458 4.8 0.4
+      vertex 1.0239 4.60001 0.4
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex -1.0239 4.60001 0.4
+      vertex -1.03458 4.8 0.4
+      vertex 1.03458 4.8 0.4
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex -3.02507 4.38614 0.4
+      vertex -1.03458 4.8 0.4
+      vertex -1.0239 4.60001 0.4
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex -3.02507 4.38614 0.4
+      vertex -3.05756 4.58382 0.4
+      vertex -1.03458 4.8 0.4
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex -4.5 4.26095 0.4
+      vertex -3.02507 4.38614 0.4
+      vertex -4.5 4.056 0.4
+    endloop
+  endfacet
+  facet normal -0 0 -1
+    outer loop
+      vertex -3.02507 4.38614 0.4
+      vertex -4.5 4.26095 0.4
+      vertex -3.05756 4.58382 0.4
+    endloop
+  endfacet
   facet normal 0.487519 -0.873112 0
     outer loop
       vertex 6.60774 -3.55379 0.4
@@ -14578,20 +14592,6 @@ solid OpenSCAD_Model
       vertex 7.97447 -2.79065 0.599999
       vertex 6.60774 -3.55379 0.4
       vertex 7.97447 -2.79065 0.4
-    endloop
-  endfacet
-  facet normal -0.218431 0.975852 0
-    outer loop
-      vertex -3.05756 4.58382 0.4
-      vertex -4.5 4.26095 0.599999
-      vertex -3.05756 4.58382 0.599999
-    endloop
-  endfacet
-  facet normal -0.218431 0.975852 0
-    outer loop
-      vertex -4.5 4.26095 0.599999
-      vertex -3.05756 4.58382 0.4
-      vertex -4.5 4.26095 0.4
     endloop
   endfacet
   facet normal -0.218434 -0.975852 0
@@ -14636,21 +14636,21 @@ solid OpenSCAD_Model
       vertex 1.03458 -4.8 0.4
     endloop
   endfacet
-  facet normal -0.839877 -0.542776 0
+  facet normal -0.839877 -0.542776 -1.08056e-16
     outer loop
       vertex -8.98285 -1.91255 0.4
       vertex -9.59329 -0.967972 0.599999
       vertex -9.59329 -0.967972 0.4
     endloop
   endfacet
-  facet normal -0.839877 -0.542776 0
+  facet normal -0.839877 -0.542776 -1.08056e-16
     outer loop
       vertex -9.59329 -0.967972 0.599999
       vertex -8.98285 -1.91255 0.4
       vertex -8.98285 -1.91255 0.599999
     endloop
   endfacet
-  facet normal 0.218435 0.975852 0
+  facet normal 0.218435 0.975852 -2.39847e-17
     outer loop
       vertex 4.9436 4.16165 0.599999
       vertex 4.36667 4.29079 0.501114
@@ -14671,7 +14671,7 @@ solid OpenSCAD_Model
       vertex 4.9436 4.16165 0.4
     endloop
   endfacet
-  facet normal 0.218387 0.975862 0
+  facet normal 0.218387 0.975862 -1.10344e-17
     outer loop
       vertex 4.36667 4.29079 0.501114
       vertex 4.3 4.30571 0.4
@@ -14706,28 +14706,28 @@ solid OpenSCAD_Model
       vertex 7.97447 2.79065 0.4
     endloop
   endfacet
-  facet normal 0.839877 0.542776 0
+  facet normal 0.839877 0.542776 -1.08056e-16
     outer loop
       vertex 9.59329 0.967972 0.599999
       vertex 8.98285 1.91255 0.4
       vertex 8.98285 1.91255 0.599999
     endloop
   endfacet
-  facet normal 0.839877 0.542776 0
+  facet normal 0.839877 0.542776 -1.08056e-16
     outer loop
       vertex 8.98285 1.91255 0.4
       vertex 9.59329 0.967972 0.599999
       vertex 9.59329 0.967972 0.4
     endloop
   endfacet
-  facet normal 0.978835 0.204651 0
+  facet normal 0.978835 0.204651 -5.84278e-17
     outer loop
       vertex 9.79567 0 0.599999
       vertex 9.59329 0.967972 0.4
       vertex 9.59329 0.967972 0.599999
     endloop
   endfacet
-  facet normal 0.978835 0.204651 0
+  facet normal 0.978835 0.204651 -5.84278e-17
     outer loop
       vertex 9.59329 0.967972 0.4
       vertex 9.79567 0 0.599999
@@ -14874,20 +14874,6 @@ solid OpenSCAD_Model
       vertex -6.52411 -3.37141 0.2
     endloop
   endfacet
-  facet normal -0.839873 0.542782 0
-    outer loop
-      vertex -9.40514 0.890625 0.2
-      vertex -8.83014 1.78035 0.4
-      vertex -8.83014 1.78035 0.2
-    endloop
-  endfacet
-  facet normal -0.839873 0.542782 0
-    outer loop
-      vertex -8.83014 1.78035 0.4
-      vertex -9.40514 0.890625 0.2
-      vertex -9.40514 0.890625 0.4
-    endloop
-  endfacet
   facet normal 0.106267 0.994338 -0
     outer loop
       vertex 3.02507 4.38614 0.2
@@ -15007,7 +14993,7 @@ solid OpenSCAD_Model
       vertex -5.1 3.8916 0.2
     endloop
   endfacet
-  facet normal -0.343098 0.9393 0
+  facet normal -0.343098 0.9393 1.38027e-17
     outer loop
       vertex -5.3 3.81854 0.399994
       vertex -6.52411 3.37141 0.2
@@ -15028,14 +15014,14 @@ solid OpenSCAD_Model
       vertex 6.52411 -3.37141 0.2
     endloop
   endfacet
-  facet normal 0.839873 -0.542782 0
+  facet normal 0.839873 -0.542782 -2.32785e-16
     outer loop
       vertex 8.83014 -1.78035 0.4
       vertex 9.40514 -0.890625 0.2
       vertex 9.40514 -0.890625 0.4
     endloop
   endfacet
-  facet normal 0.839873 -0.542782 0
+  facet normal 0.839873 -0.542782 -2.32785e-16
     outer loop
       vertex 9.40514 -0.890625 0.2
       vertex 8.83014 -1.78035 0.4
@@ -15054,6 +15040,20 @@ solid OpenSCAD_Model
       vertex -8.83014 1.78035 0.4
       vertex -7.85887 2.62613 0.2
       vertex -8.83014 1.78035 0.2
+    endloop
+  endfacet
+  facet normal -0.218429 0.975853 0
+    outer loop
+      vertex -3.02507 4.38614 0.2
+      vertex -4.5 4.056 0.4
+      vertex -3.02507 4.38614 0.4
+    endloop
+  endfacet
+  facet normal -0.218429 0.975853 0
+    outer loop
+      vertex -4.5 4.056 0.4
+      vertex -3.02507 4.38614 0.2
+      vertex -4.5 4.056 0.2
     endloop
   endfacet
   facet normal 0 0 -1
@@ -15504,20 +15504,6 @@ solid OpenSCAD_Model
       vertex 7.85887 -2.62613 0.2
     endloop
   endfacet
-  facet normal -0.218429 0.975853 0
-    outer loop
-      vertex -3.02507 4.38614 0.2
-      vertex -4.5 4.056 0.4
-      vertex -3.02507 4.38614 0.4
-    endloop
-  endfacet
-  facet normal -0.218429 0.975853 0
-    outer loop
-      vertex -4.5 4.056 0.4
-      vertex -3.02507 4.38614 0.2
-      vertex -4.5 4.056 0.2
-    endloop
-  endfacet
   facet normal -0.218431 -0.975852 0
     outer loop
       vertex -4.88719 -3.96933 0.2
@@ -15560,28 +15546,42 @@ solid OpenSCAD_Model
       vertex 1.0239 -4.60001 0.2
     endloop
   endfacet
-  facet normal -0.839873 -0.542782 0
+  facet normal -0.839873 0.542782 -2.32785e-16
+    outer loop
+      vertex -9.40514 0.890625 0.2
+      vertex -8.83014 1.78035 0.4
+      vertex -8.83014 1.78035 0.2
+    endloop
+  endfacet
+  facet normal -0.839873 0.542782 -2.32785e-16
+    outer loop
+      vertex -8.83014 1.78035 0.4
+      vertex -9.40514 0.890625 0.2
+      vertex -9.40514 0.890625 0.4
+    endloop
+  endfacet
+  facet normal -0.839873 -0.542782 2.32785e-16
     outer loop
       vertex -8.83014 -1.78035 0.2
       vertex -9.40514 -0.890625 0.4
       vertex -9.40514 -0.890625 0.2
     endloop
   endfacet
-  facet normal -0.839873 -0.542782 0
+  facet normal -0.839873 -0.542782 2.32785e-16
     outer loop
       vertex -9.40514 -0.890625 0.4
       vertex -8.83014 -1.78035 0.2
       vertex -8.83014 -1.78035 0.4
     endloop
   endfacet
-  facet normal 0.218424 0.975854 0
+  facet normal 0.218424 0.975854 -1.62225e-13
     outer loop
       vertex 4.88719 3.96933 0.4
       vertex 4.3 4.10076 0.399994
       vertex 4.3 4.10076 0.4
     endloop
   endfacet
-  facet normal 0.218526 0.975831 0
+  facet normal 0.218526 0.975831 1.97168e-17
     outer loop
       vertex 4.3 4.10076 0.399994
       vertex 4.23333 4.11569 0.320129
@@ -15595,7 +15595,7 @@ solid OpenSCAD_Model
       vertex 4.88719 3.96933 0.4
     endloop
   endfacet
-  facet normal 0.218418 0.975855 0
+  facet normal 0.218418 0.975855 3.90656e-18
     outer loop
       vertex 4.23333 4.11569 0.320129
       vertex 4.16667 4.13061 0.254639
@@ -15623,7 +15623,7 @@ solid OpenSCAD_Model
       vertex 4.88719 3.96933 0.2
     endloop
   endfacet
-  facet normal 0.218387 0.975862 0
+  facet normal 0.218387 0.975862 -2.04201e-17
     outer loop
       vertex 4.16667 4.13061 0.254639
       vertex 4.1 4.14553 0.2
@@ -15658,14 +15658,14 @@ solid OpenSCAD_Model
       vertex 7.85887 2.62613 0.2
     endloop
   endfacet
-  facet normal 0.839873 0.542782 0
+  facet normal 0.839873 0.542782 2.32785e-16
     outer loop
       vertex 9.40514 0.890625 0.4
       vertex 8.83014 1.78035 0.2
       vertex 8.83014 1.78035 0.4
     endloop
   endfacet
-  facet normal 0.839873 0.542782 0
+  facet normal 0.839873 0.542782 2.32785e-16
     outer loop
       vertex 8.83014 1.78035 0.2
       vertex 9.40514 0.890625 0.4
@@ -15686,14 +15686,14 @@ solid OpenSCAD_Model
       vertex 9.59134 0 0.2
     endloop
   endfacet
-  facet normal 0.978836 -0.204646 0
+  facet normal 0.978836 -0.204646 2.60497e-17
     outer loop
       vertex 8.84068 -0.65863 0.2
       vertex 8.97838 0 0
       vertex 8.97838 0 0.2
     endloop
   endfacet
-  facet normal 0.978836 -0.204646 0
+  facet normal 0.978836 -0.204646 2.60497e-17
     outer loop
       vertex 8.97838 0 0
       vertex 8.84068 -0.65863 0.2
@@ -15770,14 +15770,14 @@ solid OpenSCAD_Model
       vertex 4.718 -3.39236 0
     endloop
   endfacet
-  facet normal -0.978836 0.204646 0
+  facet normal -0.978836 0.204646 2.60497e-17
     outer loop
       vertex -8.97838 0 0
       vertex -8.84068 0.65863 0.2
       vertex -8.84068 0.65863 0
     endloop
   endfacet
-  facet normal -0.978836 0.204646 0
+  facet normal -0.978836 0.204646 2.60497e-17
     outer loop
       vertex -8.84068 0.65863 0.2
       vertex -8.97838 0 0
@@ -15798,14 +15798,14 @@ solid OpenSCAD_Model
       vertex 8.37224 -1.38347 0
     endloop
   endfacet
-  facet normal -0.978836 -0.204646 0
+  facet normal -0.978836 -0.204646 -2.60497e-17
     outer loop
       vertex -8.84068 -0.65863 0
       vertex -8.97838 0 0.2
       vertex -8.97838 0 0
     endloop
   endfacet
-  facet normal -0.978836 -0.204646 0
+  facet normal -0.978836 -0.204646 -2.60497e-17
     outer loop
       vertex -8.97838 0 0.2
       vertex -8.84068 -0.65863 0
@@ -15824,20 +15824,6 @@ solid OpenSCAD_Model
       vertex -6.27338 -2.82422 0.2
       vertex -7.51184 -2.13271 0
       vertex -6.27338 -2.82422 0
-    endloop
-  endfacet
-  facet normal -0.839873 0.542782 0
-    outer loop
-      vertex -8.84068 0.65863 0
-      vertex -8.37224 1.38347 0.2
-      vertex -8.37224 1.38347 0
-    endloop
-  endfacet
-  facet normal -0.839873 0.542782 0
-    outer loop
-      vertex -8.37224 1.38347 0.2
-      vertex -8.84068 0.65863 0
-      vertex -8.84068 0.65863 0.2
     endloop
   endfacet
   facet normal 0.106263 0.994338 -0
@@ -16001,7 +15987,7 @@ solid OpenSCAD_Model
       vertex -6.27338 2.82422 0
     endloop
   endfacet
-  facet normal -0.343105 0.939297 0
+  facet normal -0.343105 0.939297 -1.36664e-17
     outer loop
       vertex -5.1 3.25283 0.199997
       vertex -6.27338 2.82422 0
@@ -16022,14 +16008,14 @@ solid OpenSCAD_Model
       vertex 6.27338 -2.82422 0
     endloop
   endfacet
-  facet normal 0.839873 -0.542782 0
+  facet normal 0.839873 -0.542782 1.02141e-16
     outer loop
       vertex 8.37224 -1.38347 0.2
       vertex 8.84068 -0.65863 0
       vertex 8.84068 -0.65863 0.2
     endloop
   endfacet
-  facet normal 0.839873 -0.542782 0
+  facet normal 0.839873 -0.542782 1.02141e-16
     outer loop
       vertex 8.84068 -0.65863 0
       vertex 8.37224 -1.38347 0.2
@@ -16048,76 +16034,6 @@ solid OpenSCAD_Model
       vertex -8.37224 1.38347 0.2
       vertex -7.51184 2.13271 0
       vertex -8.37224 1.38347 0
-    endloop
-  endfacet
-  facet normal -0.21843 0.975853 0
-    outer loop
-      vertex -2.92737 3.79317 0.2
-      vertex -4.5 3.44116 0.00222778
-      vertex -4.5 3.44116 0.2
-    endloop
-  endfacet
-  facet normal -0.218432 0.975851 -0.00150788
-    outer loop
-      vertex -4.718 3.39236 0
-      vertex -4.5 3.44116 0.00222778
-      vertex -2.92737 3.79317 0
-    endloop
-  endfacet
-  facet normal -0.21843 0.975853 0
-    outer loop
-      vertex -2.92737 3.79317 0
-      vertex -4.5 3.44116 0.00222778
-      vertex -2.92737 3.79317 0.2
-    endloop
-  endfacet
-  facet normal -0.218418 0.975855 0
-    outer loop
-      vertex -4.56667 3.42624 0.00892639
-      vertex -4.56667 3.42624 0.00222778
-      vertex -4.63333 3.41132 0.00892639
-    endloop
-  endfacet
-  facet normal -0.218526 0.975831 0
-    outer loop
-      vertex -4.63333 3.41132 0.0202026
-      vertex -4.63333 3.41132 0.00892639
-      vertex -4.7 3.39639 0.0202026
-    endloop
-  endfacet
-  facet normal -0.21848 0.975841 0
-    outer loop
-      vertex -4.7 3.39639 0.0202026
-      vertex -4.718 3.39236 0.0362091
-      vertex -4.7 3.39639 0.0362091
-    endloop
-  endfacet
-  facet normal -0.21848 0.975841 0
-    outer loop
-      vertex -4.7 3.39639 0.0202026
-      vertex -4.718 3.39236 0
-      vertex -4.718 3.39236 0.0362091
-    endloop
-  endfacet
-  facet normal -0.21852 0.975832 3.77141e-05
-    outer loop
-      vertex -4.63333 3.41132 0.00892639
-      vertex -4.718 3.39236 0
-      vertex -4.7 3.39639 0.0202026
-    endloop
-  endfacet
-  facet normal -0.218466 0.975844 -0.000501439
-    outer loop
-      vertex -4.56667 3.42624 0.00222778
-      vertex -4.718 3.39236 0
-      vertex -4.63333 3.41132 0.00892639
-    endloop
-  endfacet
-  facet normal -0.218383 0.975844 -0.00614969
-    outer loop
-      vertex -4.5 3.44116 0.00222778
-      vertex -4.718 3.39236 0
-      vertex -4.56667 3.42624 0.00222778
     endloop
   endfacet
   facet normal 0 0 -1
@@ -16330,6 +16246,76 @@ solid OpenSCAD_Model
       vertex 7.51184 -2.13271 0
     endloop
   endfacet
+  facet normal -0.21843 0.975853 1.23752e-16
+    outer loop
+      vertex -2.92737 3.79317 0.2
+      vertex -4.5 3.44116 0.00222778
+      vertex -4.5 3.44116 0.2
+    endloop
+  endfacet
+  facet normal -0.218432 0.975851 -0.00150788
+    outer loop
+      vertex -4.718 3.39236 0
+      vertex -4.5 3.44116 0.00222778
+      vertex -2.92737 3.79317 0
+    endloop
+  endfacet
+  facet normal -0.21843 0.975853 0
+    outer loop
+      vertex -2.92737 3.79317 0
+      vertex -4.5 3.44116 0.00222778
+      vertex -2.92737 3.79317 0.2
+    endloop
+  endfacet
+  facet normal -0.218418 0.975855 0
+    outer loop
+      vertex -4.56667 3.42624 0.00892639
+      vertex -4.56667 3.42624 0.00222778
+      vertex -4.63333 3.41132 0.00892639
+    endloop
+  endfacet
+  facet normal -0.218526 0.975831 0
+    outer loop
+      vertex -4.63333 3.41132 0.0202026
+      vertex -4.63333 3.41132 0.00892639
+      vertex -4.7 3.39639 0.0202026
+    endloop
+  endfacet
+  facet normal -0.21848 0.975841 0
+    outer loop
+      vertex -4.7 3.39639 0.0202026
+      vertex -4.718 3.39236 0.0362091
+      vertex -4.7 3.39639 0.0362091
+    endloop
+  endfacet
+  facet normal -0.21848 0.975841 3.05305e-18
+    outer loop
+      vertex -4.7 3.39639 0.0202026
+      vertex -4.718 3.39236 0
+      vertex -4.718 3.39236 0.0362091
+    endloop
+  endfacet
+  facet normal -0.21852 0.975832 3.77141e-05
+    outer loop
+      vertex -4.63333 3.41132 0.00892639
+      vertex -4.718 3.39236 0
+      vertex -4.7 3.39639 0.0202026
+    endloop
+  endfacet
+  facet normal -0.218466 0.975844 -0.000501439
+    outer loop
+      vertex -4.56667 3.42624 0.00222778
+      vertex -4.718 3.39236 0
+      vertex -4.63333 3.41132 0.00892639
+    endloop
+  endfacet
+  facet normal -0.218383 0.975844 -0.00614969
+    outer loop
+      vertex -4.5 3.44116 0.00222778
+      vertex -4.718 3.39236 0
+      vertex -4.56667 3.42624 0.00222778
+    endloop
+  endfacet
   facet normal -0.218432 -0.975852 0
     outer loop
       vertex -4.718 -3.39236 0
@@ -16372,28 +16358,42 @@ solid OpenSCAD_Model
       vertex 0.991989 -4 0
     endloop
   endfacet
-  facet normal -0.839873 -0.542782 0
+  facet normal -0.839873 0.542782 1.02141e-16
+    outer loop
+      vertex -8.84068 0.65863 0
+      vertex -8.37224 1.38347 0.2
+      vertex -8.37224 1.38347 0
+    endloop
+  endfacet
+  facet normal -0.839873 0.542782 1.02141e-16
+    outer loop
+      vertex -8.37224 1.38347 0.2
+      vertex -8.84068 0.65863 0
+      vertex -8.84068 0.65863 0.2
+    endloop
+  endfacet
+  facet normal -0.839873 -0.542782 -1.02141e-16
     outer loop
       vertex -8.37224 -1.38347 0
       vertex -8.84068 -0.65863 0.2
       vertex -8.84068 -0.65863 0
     endloop
   endfacet
-  facet normal -0.839873 -0.542782 0
+  facet normal -0.839873 -0.542782 -1.02141e-16
     outer loop
       vertex -8.84068 -0.65863 0.2
       vertex -8.37224 -1.38347 0
       vertex -8.37224 -1.38347 0.2
     endloop
   endfacet
-  facet normal 0.21843 0.975853 0
+  facet normal 0.21843 0.975853 -2.46857e-12
     outer loop
       vertex 4.718 3.39236 0.2
       vertex 4.1 3.53069 0.199997
       vertex 4.1 3.53069 0.2
     endloop
   endfacet
-  facet normal 0.218526 0.975831 0
+  facet normal 0.218526 0.975831 7.55572e-18
     outer loop
       vertex 4.1 3.53069 0.199997
       vertex 4.03333 3.54562 0.154099
@@ -16407,7 +16407,7 @@ solid OpenSCAD_Model
       vertex 4.718 3.39236 0.2
     endloop
   endfacet
-  facet normal 0.218418 0.975855 0
+  facet normal 0.218418 0.975855 -3.91816e-17
     outer loop
       vertex 4.03333 3.54562 0.154099
       vertex 3.96667 3.56054 0.11557
@@ -16421,7 +16421,7 @@ solid OpenSCAD_Model
       vertex 4.03333 3.54562 0.154099
     endloop
   endfacet
-  facet normal 0.218387 0.975862 0
+  facet normal 0.218387 0.975862 -3.47697e-17
     outer loop
       vertex 3.96667 3.56054 0.11557
       vertex 3.9 3.57546 0.0834808
@@ -16435,7 +16435,7 @@ solid OpenSCAD_Model
       vertex 3.96667 3.56054 0.11557
     endloop
   endfacet
-  facet normal 0.218387 0.975862 0
+  facet normal 0.218387 0.975862 2.47038e-17
     outer loop
       vertex 3.9 3.57546 0.0834808
       vertex 3.83333 3.59038 0.0571899
@@ -16449,7 +16449,7 @@ solid OpenSCAD_Model
       vertex 3.9 3.57546 0.0834808
     endloop
   endfacet
-  facet normal 0.218418 0.975855 0
+  facet normal 0.218418 0.975855 -7.19529e-17
     outer loop
       vertex 3.83333 3.59038 0.0571899
       vertex 3.76667 3.6053 0.0362091
@@ -16463,7 +16463,7 @@ solid OpenSCAD_Model
       vertex 3.83333 3.59038 0.0571899
     endloop
   endfacet
-  facet normal 0.218526 0.975831 0
+  facet normal 0.218526 0.975831 1.44323e-17
     outer loop
       vertex 3.76667 3.6053 0.0362091
       vertex 3.7 3.62023 0.0202026
@@ -16477,7 +16477,7 @@ solid OpenSCAD_Model
       vertex 3.76667 3.6053 0.0362091
     endloop
   endfacet
-  facet normal 0.218387 0.975862 0
+  facet normal 0.218387 0.975862 -9.89457e-17
     outer loop
       vertex 3.7 3.62023 0.0202026
       vertex 3.63333 3.63515 0.00892639
@@ -16512,7 +16512,7 @@ solid OpenSCAD_Model
       vertex 3.56667 3.65007 0.2
     endloop
   endfacet
-  facet normal 0.218433 0.975852 0
+  facet normal 0.218433 0.975852 1.42009e-17
     outer loop
       vertex 3.56667 3.65007 0.00892639
       vertex 2.92737 3.79317 0
@@ -16540,56 +16540,56 @@ solid OpenSCAD_Model
       vertex 7.51184 2.13271 0
     endloop
   endfacet
-  facet normal 0.839873 0.542782 0
+  facet normal 0.839873 0.542782 -1.02141e-16
     outer loop
       vertex 8.84068 0.65863 0.2
       vertex 8.37224 1.38347 0
       vertex 8.37224 1.38347 0.2
     endloop
   endfacet
-  facet normal 0.839873 0.542782 0
+  facet normal 0.839873 0.542782 -1.02141e-16
     outer loop
       vertex 8.37224 1.38347 0
       vertex 8.84068 0.65863 0.2
       vertex 8.84068 0.65863 0
     endloop
   endfacet
-  facet normal 0.978836 0.204646 0
+  facet normal 0.978836 0.204646 -2.60497e-17
     outer loop
       vertex 8.97838 0 0.2
       vertex 8.84068 0.65863 0
       vertex 8.84068 0.65863 0.2
     endloop
   endfacet
-  facet normal 0.978836 0.204646 0
+  facet normal 0.978836 0.204646 -2.60497e-17
     outer loop
       vertex 8.84068 0.65863 0
       vertex 8.97838 0 0.2
       vertex 8.97838 0 0
     endloop
   endfacet
-  facet normal 0.839865 0.542795 0
+  facet normal 0.839865 0.542795 -4.27576e-19
     outer loop
       vertex 9.78148 1.04528 29
       vertex 9.13545 2.04488 1
       vertex 9.13545 2.04488 29
     endloop
   endfacet
-  facet normal 0.839865 0.542795 0
+  facet normal 0.839865 0.542795 -4.27576e-19
     outer loop
       vertex 9.13545 2.04488 1
       vertex 9.78148 1.04528 29
       vertex 9.78148 1.04528 1
     endloop
   endfacet
-  facet normal 0.978839 0.20463 0
+  facet normal 0.978839 0.20463 -3.87149e-19
     outer loop
       vertex 10 0 29
       vertex 9.78148 1.04528 1
       vertex 9.78148 1.04528 29
     endloop
   endfacet
-  facet normal 0.978839 0.20463 0
+  facet normal 0.978839 0.20463 -3.87149e-19
     outer loop
       vertex 9.78148 1.04528 1
       vertex 10 0 29
@@ -16624,14 +16624,14 @@ solid OpenSCAD_Model
       vertex -9.13545 2.04488 1
     endloop
   endfacet
-  facet normal -0.839865 -0.542795 0
+  facet normal -0.839865 -0.542795 -4.27576e-19
     outer loop
       vertex -9.13545 -2.04488 1
       vertex -9.78148 -1.04528 29
       vertex -9.78148 -1.04528 1
     endloop
   endfacet
-  facet normal -0.839865 -0.542795 0
+  facet normal -0.839865 -0.542795 -4.27576e-19
     outer loop
       vertex -9.78148 -1.04528 29
       vertex -9.13545 -2.04488 1
@@ -16680,7 +16680,7 @@ solid OpenSCAD_Model
       vertex 4.43333 4.48082 28.5287
     endloop
   endfacet
-  facet normal 0.218387 0.975862 0
+  facet normal 0.218387 0.975862 3.93224e-16
     outer loop
       vertex 3.56667 4.67482 28.057
       vertex 3.5 4.68974 28.052
@@ -16708,14 +16708,14 @@ solid OpenSCAD_Model
       vertex 3.09017 4.78148 1
     endloop
   endfacet
-  facet normal 0.978839 -0.20463 0
+  facet normal 0.978839 -0.20463 3.87149e-19
     outer loop
       vertex 9.78148 -1.04528 29
       vertex 10 0 1
       vertex 10 0 29
     endloop
   endfacet
-  facet normal 0.978839 -0.20463 0
+  facet normal 0.978839 -0.20463 3.87149e-19
     outer loop
       vertex 10 0 1
       vertex 9.78148 -1.04528 29
@@ -16734,20 +16734,6 @@ solid OpenSCAD_Model
       vertex 3.09017 -4.78148 29
       vertex 1.04528 -5 1
       vertex 3.09017 -4.78148 1
-    endloop
-  endfacet
-  facet normal -0.106257 0.994339 0
-    outer loop
-      vertex -3.09017 4.78148 1
-      vertex -1.04528 5 27.9945
-      vertex -1.04528 5 1
-    endloop
-  endfacet
-  facet normal -0.106257 0.994339 0
-    outer loop
-      vertex -1.04528 5 27.9945
-      vertex -3.09017 4.78148 1
-      vertex -3.09017 4.78148 28.035
     endloop
   endfacet
   facet normal -0.487519 -0.873112 0
@@ -16820,28 +16806,28 @@ solid OpenSCAD_Model
       vertex -1.04528 -5 1
     endloop
   endfacet
-  facet normal -0.839865 0.542795 0
+  facet normal -0.839865 0.542795 4.27576e-19
     outer loop
       vertex -9.78148 1.04528 1
       vertex -9.13545 2.04488 29
       vertex -9.13545 2.04488 1
     endloop
   endfacet
-  facet normal -0.839865 0.542795 0
+  facet normal -0.839865 0.542795 4.27576e-19
     outer loop
       vertex -9.13545 2.04488 29
       vertex -9.78148 1.04528 1
       vertex -9.78148 1.04528 29
     endloop
   endfacet
-  facet normal -0.978839 0.20463 0
+  facet normal -0.978839 0.20463 3.87149e-19
     outer loop
       vertex -10 0 1
       vertex -9.78148 1.04528 29
       vertex -9.78148 1.04528 1
     endloop
   endfacet
-  facet normal -0.978839 0.20463 0
+  facet normal -0.978839 0.20463 3.87149e-19
     outer loop
       vertex -9.78148 1.04528 29
       vertex -10 0 1
@@ -16876,7 +16862,7 @@ solid OpenSCAD_Model
       vertex -6.69131 3.73619 29
     endloop
   endfacet
-  facet normal -0.343112 0.939295 0
+  facet normal -0.343112 0.939295 -8.79824e-19
     outer loop
       vertex -5.43333 4.19569 28.9467
       vertex -5.36667 4.22004 29
@@ -16890,70 +16876,56 @@ solid OpenSCAD_Model
       vertex -5.43333 4.19569 28.9467
     endloop
   endfacet
-  facet normal -0.343098 0.9393 0
+  facet normal -0.343098 0.9393 -2.41698e-19
     outer loop
       vertex -6.69131 3.73619 1
       vertex -5.5 4.17134 28.5861
       vertex -5.5 4.17134 1
     endloop
   endfacet
-  facet normal -0.343098 0.9393 0
+  facet normal -0.343098 0.9393 -2.38125e-19
     outer loop
       vertex -5.5 4.17134 28.5861
       vertex -6.69131 3.73619 1
       vertex -6.69131 3.73619 29
     endloop
   endfacet
-  facet normal -0.978839 -0.20463 0
+  facet normal -0.978839 -0.20463 -3.87149e-19
     outer loop
       vertex -9.78148 -1.04528 1
       vertex -10 0 29
       vertex -10 0 1
     endloop
   endfacet
-  facet normal -0.978839 -0.20463 0
+  facet normal -0.978839 -0.20463 -3.87149e-19
     outer loop
       vertex -10 0 29
       vertex -9.78148 -1.04528 1
       vertex -9.78148 -1.04528 29
     endloop
   endfacet
-  facet normal -0.218437 0.975851 0
+  facet normal -0.218437 0.975851 -9.75381e-20
     outer loop
       vertex -4.5 4.4659 1
       vertex -3.09017 4.78148 28.035
       vertex -3.09017 4.78148 1
     endloop
   endfacet
-  facet normal -0.218437 0.975851 0
+  facet normal -0.218437 0.975851 -9.73275e-20
     outer loop
       vertex -3.09017 4.78148 28.035
       vertex -4.5 4.4659 1
       vertex -4.5 4.4659 28.0935
     endloop
   endfacet
-  facet normal -0.218436 -0.975851 0
-    outer loop
-      vertex -5 -4.35398 1
-      vertex -3.09017 -4.78148 29
-      vertex -5 -4.35398 29
-    endloop
-  endfacet
-  facet normal -0.218436 -0.975851 -0
-    outer loop
-      vertex -3.09017 -4.78148 29
-      vertex -5 -4.35398 1
-      vertex -3.09017 -4.78148 1
-    endloop
-  endfacet
-  facet normal 0.839865 -0.542795 0
+  facet normal 0.839865 -0.542795 4.27576e-19
     outer loop
       vertex 9.13545 -2.04488 29
       vertex 9.78148 -1.04528 1
       vertex 9.78148 -1.04528 29
     endloop
   endfacet
-  facet normal 0.839865 -0.542795 0
+  facet normal 0.839865 -0.542795 4.27576e-19
     outer loop
       vertex 9.78148 -1.04528 1
       vertex 9.13545 -2.04488 29
@@ -16986,6 +16958,20 @@ solid OpenSCAD_Model
       vertex 5 4.35398 29
       vertex 6.69131 3.73619 1
       vertex 5 4.35398 1
+    endloop
+  endfacet
+  facet normal -0.106257 0.994339 2.59822e-19
+    outer loop
+      vertex -3.09017 4.78148 1
+      vertex -1.04528 5 27.9945
+      vertex -1.04528 5 1
+    endloop
+  endfacet
+  facet normal -0.106257 0.994339 2.59433e-19
+    outer loop
+      vertex -1.04528 5 27.9945
+      vertex -3.09017 4.78148 1
+      vertex -3.09017 4.78148 28.035
     endloop
   endfacet
   facet normal -0.343101 -0.939299 0
@@ -17042,6 +17028,20 @@ solid OpenSCAD_Model
       vertex 8.09017 -2.95511 29
       vertex 6.69131 -3.73619 1
       vertex 8.09017 -2.95511 1
+    endloop
+  endfacet
+  facet normal -0.218436 -0.975851 0
+    outer loop
+      vertex -5 -4.35398 1
+      vertex -3.09017 -4.78148 29
+      vertex -5 -4.35398 29
+    endloop
+  endfacet
+  facet normal -0.218436 -0.975851 -0
+    outer loop
+      vertex -3.09017 -4.78148 29
+      vertex -5 -4.35398 1
+      vertex -3.09017 -4.78148 1
     endloop
   endfacet
   facet normal 0 1 0
@@ -17114,7 +17114,7 @@ solid OpenSCAD_Model
       vertex 3.05756 4.58382 29.5267
     endloop
   endfacet
-  facet normal 0 0.182236 0.983255
+  facet normal -1.13638e-16 0.182236 0.983255
     outer loop
       vertex 3.43333 160 0.721984
       vertex -1.03458 4.8 29.4866
@@ -17401,7 +17401,7 @@ solid OpenSCAD_Model
       vertex 3.43333 160 0.721984
     endloop
   endfacet
-  facet normal 0 0.182236 0.983255
+  facet normal 3.013e-14 0.182236 0.983255
     outer loop
       vertex 3.43333 4.4997 29.5423
       vertex 3.5 160 0.721985
@@ -17569,7 +17569,7 @@ solid OpenSCAD_Model
       vertex 3.5 159.998 0.00222778
     endloop
   endfacet
-  facet normal 0 0.182235 0.983255
+  facet normal -2.57575e-14 0.182235 0.983255
     outer loop
       vertex 3.5 4.48478 29.5428
       vertex 3.56667 159.998 0.720139
@@ -17597,7 +17597,7 @@ solid OpenSCAD_Model
       vertex 3.5 4.68974 28.0543
     endloop
   endfacet
-  facet normal 0 -0.182933 -0.983125
+  facet normal -4.52898e-18 -0.182933 -0.983125
     outer loop
       vertex 3.56667 156.009 0.00892639
       vertex 3.5 156.045 0.00222778
@@ -17681,7 +17681,7 @@ solid OpenSCAD_Model
       vertex 3.63333 159.991 0.00892639
     endloop
   endfacet
-  facet normal 0 0.182235 0.983255
+  facet normal -1.25932e-14 0.182235 0.983255
     outer loop
       vertex 3.56667 4.46986 29.5387
       vertex 3.63333 159.991 0.714569
@@ -17765,7 +17765,7 @@ solid OpenSCAD_Model
       vertex 3.7 159.98 0.0202026
     endloop
   endfacet
-  facet normal 0 0.182235 0.983255
+  facet normal 5.41685e-15 0.182235 0.983255
     outer loop
       vertex 3.63333 4.45494 29.53
       vertex 3.7 159.98 0.705185
@@ -17849,7 +17849,7 @@ solid OpenSCAD_Model
       vertex 3.76667 159.964 0.0362091
     endloop
   endfacet
-  facet normal 0 0.182235 0.983255
+  facet normal -3.78656e-14 0.182235 0.983255
     outer loop
       vertex 3.7 4.44001 29.5165
       vertex 3.76667 159.964 0.691879
@@ -17933,7 +17933,7 @@ solid OpenSCAD_Model
       vertex 3.83333 159.943 0.0571899
     endloop
   endfacet
-  facet normal 0 0.182235 0.983255
+  facet normal -2.43914e-14 0.182235 0.983255
     outer loop
       vertex 3.76667 4.42509 29.4979
       vertex 3.83333 159.943 0.674423
@@ -18017,7 +18017,7 @@ solid OpenSCAD_Model
       vertex 3.9 159.917 0.0834808
     endloop
   endfacet
-  facet normal 0 0.182235 0.983255
+  facet normal -4.05969e-14 0.182235 0.983255
     outer loop
       vertex 3.83333 4.41017 29.4739
       vertex 3.9 159.917 0.652542
@@ -18122,7 +18122,7 @@ solid OpenSCAD_Model
       vertex 3.96667 4.49972 29.3855
     endloop
   endfacet
-  facet normal 0 0.182236 0.983255
+  facet normal -1.42336e-14 0.182236 0.983255
     outer loop
       vertex 3.9 4.39525 29.4441
       vertex 3.96667 159.884 0.62587
@@ -18213,7 +18213,7 @@ solid OpenSCAD_Model
       vertex 4.03333 4.42168 29.4
     endloop
   endfacet
-  facet normal 0 0.182235 0.983255
+  facet normal 4.26958e-14 0.182235 0.983255
     outer loop
       vertex 3.96667 4.49972 29.3855
       vertex 4.03333 159.846 0.593826
@@ -18227,7 +18227,7 @@ solid OpenSCAD_Model
       vertex 4.03333 4.4848 29.3883
     endloop
   endfacet
-  facet normal 0 0.183068 0.9831
+  facet normal -5.5138e-18 0.183068 0.9831
     outer loop
       vertex 3.96667 4.38033 29.4077
       vertex 4.03333 4.42168 29.4
@@ -18325,7 +18325,7 @@ solid OpenSCAD_Model
       vertex 4.1 159.8 0.199997
     endloop
   endfacet
-  facet normal 0 0.182235 0.983255
+  facet normal 1.40487e-14 0.182235 0.983255
     outer loop
       vertex 4.03333 4.4848 29.3416
       vertex 4.1 159.8 0.555634
@@ -18409,7 +18409,7 @@ solid OpenSCAD_Model
       vertex 4.16667 159.745 0.254639
     endloop
   endfacet
-  facet normal 0 0.182236 0.983255
+  facet normal -1.30083e-14 0.182236 0.983255
     outer loop
       vertex 4.1 4.46988 29.2888
       vertex 4.16667 159.745 0.510193
@@ -18500,7 +18500,7 @@ solid OpenSCAD_Model
       vertex 4.23333 4.50487 29.1345
     endloop
   endfacet
-  facet normal 0 0.182236 0.983255
+  facet normal 2.57892e-14 0.182236 0.983255
     outer loop
       vertex 4.16667 4.45496 29.225
       vertex 4.23333 159.68 0.455734
@@ -18514,7 +18514,7 @@ solid OpenSCAD_Model
       vertex 4.23333 4.44003 29.2277
     endloop
   endfacet
-  facet normal 0 0.182236 0.983255
+  facet normal -7.86896e-15 0.182236 0.983255
     outer loop
       vertex 4.23333 4.50487 29.1345
       vertex 4.3 159.542 0.399994
@@ -18584,7 +18584,7 @@ solid OpenSCAD_Model
       vertex 4.3 159.542 0.399994
     endloop
   endfacet
-  facet normal 0 0.182235 0.983255
+  facet normal 8.13517e-15 0.182235 0.983255
     outer loop
       vertex 4.3 4.48995 29.0344
       vertex 4.36667 158.442 0.501114
@@ -18668,7 +18668,7 @@ solid OpenSCAD_Model
       vertex 4.36667 4.49574 28.8911
     endloop
   endfacet
-  facet normal 0 0.182235 0.983255
+  facet normal 3.68808e-15 0.182235 0.983255
     outer loop
       vertex 4.36667 4.49574 28.8911
       vertex 4.43333 156.92 0.640991
@@ -18738,7 +18738,7 @@ solid OpenSCAD_Model
       vertex 4.43333 156.92 0.640991
     endloop
   endfacet
-  facet normal 0 0.182235 0.983255
+  facet normal 2.217e-14 0.182235 0.983255
     outer loop
       vertex 4.43333 4.48082 28.5287
       vertex 4.5 153.013 1
